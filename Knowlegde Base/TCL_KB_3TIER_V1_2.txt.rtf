@@ -1,0 +1,667 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2822
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;\f1\fnil\fcharset0 AppleSymbols;}
+{\colortbl;\red255\green255\blue255;}
+{\*\expandedcolortbl;;}
+\paperw11900\paperh16840\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+
+\f0\fs24 \cf0 # TCL KB (3-tier) for all Disorders\
+# 3-tier system allows the following classification:\
+#   - Core Symptom:           0.95\
+#   - Secondary Symptom:  0.85\
+#   - Associated Symptom:  0.70\
+MentalDisorder 
+\f1 \uc0\u8801 
+\f0  Disorder\
+Episode 
+\f1 \uc0\u8801 
+\f0  ClinicalEpisode\
+Symptom 
+\f1 \uc0\u8801 
+\f0  Finding\
+\
+# === DepressedMoodEpisode ===\
+\
+DepressedMoodEpisode 
+\f1 \uc0\u8849 
+\f0  Episode\
+DepressedMoodEpisode 
+\f1 \uc0\u8849 
+\f0  hasDuration \uc0\u8805  "P14D"\
+DepressedMoodEpisode 
+\f1 \uc0\u8849 
+\f0  hasCoreSymptom 
+\f1 \uc0\u8712 
+\f0  \{DepressedMood\}\
+\
+0.70 :: T(DepressedMoodEpisode) 
+\f1 \uc0\u8849 
+\f0  Agitation\
+0.70 :: T(DepressedMoodEpisode) 
+\f1 \uc0\u8849 
+\f0  Anger\
+0.85 :: T(DepressedMoodEpisode) 
+\f1 \uc0\u8849 
+\f0  Anhedonia\
+0.70 :: T(DepressedMoodEpisode) 
+\f1 \uc0\u8849 
+\f0  Anxiety\
+0.70 :: T(DepressedMoodEpisode) 
+\f1 \uc0\u8849 
+\f0  WeightChanges\
+0.70 :: T(DepressedMoodEpisode) 
+\f1 \uc0\u8849 
+\f0  AppetiteChanges\
+0.70 :: T(DepressedMoodEpisode) 
+\f1 \uc0\u8849 
+\f0  Delusions\
+0.85 :: T(DepressedMoodEpisode) 
+\f1 \uc0\u8849 
+\f0  Fatigue\
+0.70 :: T(DepressedMoodEpisode) 
+\f1 \uc0\u8849 
+\f0  Fear\
+0.70 :: T(DepressedMoodEpisode) 
+\f1 \uc0\u8849 
+\f0  Guilt\
+0.70 :: T(DepressedMoodEpisode) 
+\f1 \uc0\u8849 
+\f0  Hallucinations\
+0.70 :: T(DepressedMoodEpisode) 
+\f1 \uc0\u8849 
+\f0  Headaches\
+0.70 :: T(DepressedMoodEpisode) 
+\f1 \uc0\u8849 
+\f0  Hopelessness\
+0.70 :: T(DepressedMoodEpisode) 
+\f1 \uc0\u8849 
+\f0  Hypersomnia\
+0.70 :: T(DepressedMoodEpisode) 
+\f1 \uc0\u8849 
+\f0  Insomnia\
+0.70 :: T(DepressedMoodEpisode) 
+\f1 \uc0\u8849 
+\f0  Isolation\
+0.70 :: T(DepressedMoodEpisode) 
+\f1 \uc0\u8849 
+\f0  LackOfSelfEsteem\
+0.70 :: T(DepressedMoodEpisode) 
+\f1 \uc0\u8849 
+\f0  LossOfInterest\
+0.70 :: T(DepressedMoodEpisode) 
+\f1 \uc0\u8849 
+\f0  LossOfSexDrive\
+0.70 :: T(DepressedMoodEpisode) 
+\f1 \uc0\u8849 
+\f0  LowEnergy\
+0.70 :: T(DepressedMoodEpisode) 
+\f1 \uc0\u8849 
+\f0  NegativeThinking\
+0.70 :: T(DepressedMoodEpisode) 
+\f1 \uc0\u8849 
+\f0  NeglectAppearence\
+0.70 :: T(DepressedMoodEpisode) 
+\f1 \uc0\u8849 
+\f0  PersistenApprehension\
+0.85 :: T(DepressedMoodEpisode) 
+\f1 \uc0\u8849 
+\f0  PoorConcentration\
+0.70 :: T(DepressedMoodEpisode) 
+\f1 \uc0\u8849 
+\f0  PsychomotorRetardation\
+0.70 :: T(DepressedMoodEpisode) 
+\f1 \uc0\u8849 
+\f0  Sadness\
+0.85 :: T(DepressedMoodEpisode) 
+\f1 \uc0\u8849 
+\f0  SleepDifficulties\
+0.70 :: T(DepressedMoodEpisode) 
+\f1 \uc0\u8849 
+\f0  SuicidalBehavior\
+0.70 :: T(DepressedMoodEpisode) 
+\f1 \uc0\u8849 
+\f0  SuicidalThoughts\
+\
+# === MajorDepressiveEpisode ===\
+\
+MajorDepressiveEpisode 
+\f1 \uc0\u8849 
+\f0  Episode\
+MajorDepressiveEpisode 
+\f1 \uc0\u8849 
+\f0  hasDuration \uc0\u8805  "P14D"\
+MajorDepressiveEpisode 
+\f1 \uc0\u8849 
+\f0  hasCoreSymptom 
+\f1 \uc0\u8712 
+\f0  \{DepressedMood, Anhedonia, LossOfInterest\}\
+\
+0.85 :: T(MajorDepressiveEpisode) 
+\f1 \uc0\u8849 
+\f0  WeightChanges\
+0.85 :: T(MajorDepressiveEpisode) 
+\f1 \uc0\u8849 
+\f0  AppetiteChanges\
+0.85 :: T(MajorDepressiveEpisode) 
+\f1 \uc0\u8849 
+\f0  Guilt\
+0.70 :: T(MajorDepressiveEpisode) 
+\f1 \uc0\u8849 
+\f0  LackOfSelfEsteem\
+0.95 :: T(MajorDepressiveEpisode) 
+\f1 \uc0\u8849 
+\f0  LossOfInterest\
+0.85 :: T(MajorDepressiveEpisode) 
+\f1 \uc0\u8849 
+\f0  LowEnergy\
+0.85 :: T(MajorDepressiveEpisode) 
+\f1 \uc0\u8849 
+\f0  SleepDifficulties\
+0.85 :: T(MajorDepressiveEpisode) 
+\f1 \uc0\u8849 
+\f0  SuicidalThoughts\
+\
+# === MixedEpisode ===\
+\
+MixedEpisode 
+\f1 \uc0\u8849 
+\f0  Episode\
+\
+0.85 :: T(MixedEpisode) 
+\f1 \uc0\u8849 
+\f0  Irritability\
+0.70 :: T(MixedEpisode) 
+\f1 \uc0\u8849 
+\f0  Sadness\
+\
+# === PanicAttack ===\
+\
+PanicAttack 
+\f1 \uc0\u8849 
+\f0  Episode\
+PanicAttack 
+\f1 \uc0\u8849 
+\f0  abruptSurge true\
+PanicAttack 
+\f1 \uc0\u8849 
+\f0  peaksWithin \uc0\u8804  "PT10M"\
+\
+0.70 :: T(PanicAttack) 
+\f1 \uc0\u8849 
+\f0  Apprehension\
+0.70 :: T(PanicAttack) 
+\f1 \uc0\u8849 
+\f0  Fear\
+\
+# === PathologicalAnxiety ===\
+\
+PathologicalAnxiety 
+\f1 \uc0\u8849 
+\f0  MentalDisorder\
+\
+0.95 :: T(PathologicalAnxiety) 
+\f1 \uc0\u8849 
+\f0  Anxiety\
+0.70 :: T(PathologicalAnxiety) 
+\f1 \uc0\u8849 
+\f0  Dysphoria\
+\
+# === AcuteStressDisorder ===\
+\
+AcuteStressDisorder 
+\f1 \uc0\u8849 
+\f0  MentalDisorder\
+\
+0.70 :: T(AcuteStressDisorder) 
+\f1 \uc0\u8849 
+\f0  Anxiety\
+0.70 :: T(AcuteStressDisorder) 
+\f1 \uc0\u8849 
+\f0  Depersonalization\
+0.70 :: T(AcuteStressDisorder) 
+\f1 \uc0\u8849 
+\f0  Derealization\
+0.70 :: T(AcuteStressDisorder) 
+\f1 \uc0\u8849 
+\f0  DissociativeAmnesia\
+0.70 :: T(AcuteStressDisorder) 
+\f1 \uc0\u8849 
+\f0  Flashbacks\
+0.70 :: T(AcuteStressDisorder) 
+\f1 \uc0\u8849 
+\f0  Guilt\
+0.70 :: T(AcuteStressDisorder) 
+\f1 \uc0\u8849 
+\f0  Irritability\
+0.70 :: T(AcuteStressDisorder) 
+\f1 \uc0\u8849 
+\f0  PersistenApprehension\
+0.85 :: T(AcuteStressDisorder) 
+\f1 \uc0\u8849 
+\f0  PoorConcentration\
+0.70 :: T(AcuteStressDisorder) 
+\f1 \uc0\u8849 
+\f0  ReducedAwareness\
+0.70 :: T(AcuteStressDisorder) 
+\f1 \uc0\u8849 
+\f0  Restlessness\
+0.70 :: T(AcuteStressDisorder) 
+\f1 \uc0\u8849 
+\f0  SleepDifficulties\
+0.85 :: T(AcuteStressDisorder) 
+\f1 \uc0\u8849 
+\f0  Numbing\
+\
+# === GAD ===\
+\
+GAD 
+\f1 \uc0\u8849 
+\f0  MentalDisorder\
+GAD 
+\f1 \uc0\u8849 
+\f0  hasDuration \uc0\u8805  "P6M"\
+GAD 
+\f1 \uc0\u8849 
+\f0  worryIsDifficultToControl true\
+\
+0.95 :: T(GAD) 
+\f1 \uc0\u8849 
+\f0  Anxiety\
+0.95 :: T(GAD) 
+\f1 \uc0\u8849 
+\f0  Apprehension\
+0.70 :: T(GAD) 
+\f1 \uc0\u8849 
+\f0  AppetiteChanges\
+0.70 :: T(GAD) 
+\f1 \uc0\u8849 
+\f0  Concerns\
+0.70 :: T(GAD) 
+\f1 \uc0\u8849 
+\f0  Diarrhea\
+0.70 :: T(GAD) 
+\f1 \uc0\u8849 
+\f0  Ediginess\
+0.70 :: T(GAD) 
+\f1 \uc0\u8849 
+\f0  Fear\
+0.70 :: T(GAD) 
+\f1 \uc0\u8849 
+\f0  Headaches\
+0.70 :: T(GAD) 
+\f1 \uc0\u8849 
+\f0  HeartPalpitations\
+0.85 :: T(GAD) 
+\f1 \uc0\u8849 
+\f0  Irritability\
+0.85 :: T(GAD) 
+\f1 \uc0\u8849 
+\f0  MuscleTension\
+0.70 :: T(GAD) 
+\f1 \uc0\u8849 
+\f0  Nausea\
+0.70 :: T(GAD) 
+\f1 \uc0\u8849 
+\f0  Nervousness\
+0.70 :: T(GAD) 
+\f1 \uc0\u8849 
+\f0  Palpitations\
+0.70 :: T(GAD) 
+\f1 \uc0\u8849 
+\f0  PersistenApprehension\
+0.85 :: T(GAD) 
+\f1 \uc0\u8849 
+\f0  PoorConcentration\
+0.85 :: T(GAD) 
+\f1 \uc0\u8849 
+\f0  Restlessness\
+0.85 :: T(GAD) 
+\f1 \uc0\u8849 
+\f0  SleepDifficulties\
+0.70 :: T(GAD) 
+\f1 \uc0\u8849 
+\f0  Trembling\
+0.70 :: T(GAD) 
+\f1 \uc0\u8849 
+\f0  Unease\
+0.70 :: T(GAD) 
+\f1 \uc0\u8849 
+\f0  Vomiting\
+\
+# === NeuroticDisorder ===\
+\
+NeuroticDisorder 
+\f1 \uc0\u8849 
+\f0  MentalDisorder\
+\
+0.95 :: T(NeuroticDisorder) 
+\f1 \uc0\u8849 
+\f0  Anxiety\
+\
+# === ObsessiveCompulsiveDisorder ===\
+\
+ObsessiveCompulsiveDisorder 
+\f1 \uc0\u8849 
+\f0  MentalDisorder\
+\
+0.85 :: T(ObsessiveCompulsiveDisorder) 
+\f1 \uc0\u8849 
+\f0  Anxiety\
+0.70 :: T(ObsessiveCompulsiveDisorder) 
+\f1 \uc0\u8849 
+\f0  Concerns\
+0.85 :: T(ObsessiveCompulsiveDisorder) 
+\f1 \uc0\u8849 
+\f0  ContaminationConcernsWashing\
+0.95 :: T(ObsessiveCompulsiveDisorder) 
+\f1 \uc0\u8849 
+\f0  IntrusiveThoughts\
+0.95 :: T(ObsessiveCompulsiveDisorder) 
+\f1 \uc0\u8849 
+\f0  RepetitiveActions\
+\
+# === PanicDisorder ===\
+\
+PanicDisorder 
+\f1 \uc0\u8849 
+\f0  MentalDisorder\
+\
+0.70 :: T(PanicDisorder) 
+\f1 \uc0\u8849 
+\f0  Anxiety\
+0.70 :: T(PanicDisorder) 
+\f1 \uc0\u8849 
+\f0  Apprehension\
+0.70 :: T(PanicDisorder) 
+\f1 \uc0\u8849 
+\f0  Breathlessness\
+0.70 :: T(PanicDisorder) 
+\f1 \uc0\u8849 
+\f0  ChestPain\
+0.70 :: T(PanicDisorder) 
+\f1 \uc0\u8849 
+\f0  Choking\
+0.70 :: T(PanicDisorder) 
+\f1 \uc0\u8849 
+\f0  Concerns\
+0.70 :: T(PanicDisorder) 
+\f1 \uc0\u8849 
+\f0  Dizziness\
+0.70 :: T(PanicDisorder) 
+\f1 \uc0\u8849 
+\f0  Fear\
+0.85 :: T(PanicDisorder) 
+\f1 \uc0\u8849 
+\f0  AbdominalDistress\
+0.70 :: T(PanicDisorder) 
+\f1 \uc0\u8849 
+\f0  HeartPalpitations\
+0.70 :: T(PanicDisorder) 
+\f1 \uc0\u8849 
+\f0  Nausea\
+0.70 :: T(PanicDisorder) 
+\f1 \uc0\u8849 
+\f0  Palpitations\
+0.70 :: T(PanicDisorder) 
+\f1 \uc0\u8849 
+\f0  Sweating\
+\
+# === SocialPhobia ===\
+\
+SocialPhobia 
+\f1 \uc0\u8849 
+\f0  MentalDisorder\
+SocialPhobia 
+\f1 \uc0\u8849 
+\f0  markedFearOfSocialScrutiny true\
+SocialPhobia 
+\f1 \uc0\u8849 
+\f0  hasDuration \uc0\u8805  "P6M"\
+\
+0.70 :: T(SocialPhobia) 
+\f1 \uc0\u8849 
+\f0  Anxiety\
+0.85 :: T(SocialPhobia) 
+\f1 \uc0\u8849 
+\f0  Blushing\
+0.85 :: T(SocialPhobia) 
+\f1 \uc0\u8849 
+\f0  Confusion\
+0.85 :: T(SocialPhobia) 
+\f1 \uc0\u8849 
+\f0  Diarrhea\
+0.95 :: T(SocialPhobia) 
+\f1 \uc0\u8849 
+\f0  Fear\
+0.85 :: T(SocialPhobia) 
+\f1 \uc0\u8849 
+\f0  AbdominalDistress\
+0.85 :: T(SocialPhobia) 
+\f1 \uc0\u8849 
+\f0  MuscleTension\
+0.85 :: T(SocialPhobia) 
+\f1 \uc0\u8849 
+\f0  Palpitations\
+0.85 :: T(SocialPhobia) 
+\f1 \uc0\u8849 
+\f0  Sweating\
+\
+# === PostTraumaticStressDisorder ===\
+\
+PostTraumaticStressDisorder 
+\f1 \uc0\u8849 
+\f0  MentalDisorder\
+PostTraumaticStressDisorder 
+\f1 \uc0\u8849 
+\f0  traumaExposure true\
+PostTraumaticStressDisorder 
+\f1 \uc0\u8849 
+\f0  hasDuration \uc0\u8805  "P1M"\
+\
+0.85 :: T(PostTraumaticStressDisorder) 
+\f1 \uc0\u8849 
+\f0  Anxiety\
+0.70 :: T(PostTraumaticStressDisorder) 
+\f1 \uc0\u8849 
+\f0  IntenseStartleExperience\
+0.85 :: T(PostTraumaticStressDisorder) 
+\f1 \uc0\u8849 
+\f0  Flashbacks\
+0.85 :: T(PostTraumaticStressDisorder) 
+\f1 \uc0\u8849 
+\f0  Insomnia\
+0.85 :: T(PostTraumaticStressDisorder) 
+\f1 \uc0\u8849 
+\f0  Nightmares\
+0.85 :: T(PostTraumaticStressDisorder) 
+\f1 \uc0\u8849 
+\f0  PoorConcentration\
+0.70 :: T(PostTraumaticStressDisorder) 
+\f1 \uc0\u8849 
+\f0  SleepDifficulties\
+0.85 :: T(PostTraumaticStressDisorder) 
+\f1 \uc0\u8849 
+\f0  Numbing\
+0.70 :: T(PostTraumaticStressDisorder) 
+\f1 \uc0\u8849 
+\f0  TraumaticMemories\
+\
+# === SeparationAnxietyDisorder ===\
+\
+SeparationAnxietyDisorder 
+\f1 \uc0\u8849 
+\f0  MentalDisorder\
+\
+0.70 :: T(SeparationAnxietyDisorder) 
+\f1 \uc0\u8849 
+\f0  Anxiety\
+\
+# === SubstanceInducedAnxietyDisorder ===\
+\
+SubstanceInducedAnxietyDisorder 
+\f1 \uc0\u8849 
+\f0  MentalDisorder\
+\
+0.70 :: T(SubstanceInducedAnxietyDisorder) 
+\f1 \uc0\u8849 
+\f0  Anxiety\
+\
+# === AtypicalDepressiveDisorder ===\
+\
+AtypicalDepressiveDisorder 
+\f1 \uc0\u8849 
+\f0  MentalDisorder\
+\
+0.70 :: T(AtypicalDepressiveDisorder) 
+\f1 \uc0\u8849 
+\f0  Anhedonia\
+0.70 :: T(AtypicalDepressiveDisorder) 
+\f1 \uc0\u8849 
+\f0  WeightChanges\
+0.70 :: T(AtypicalDepressiveDisorder) 
+\f1 \uc0\u8849 
+\f0  AppetiteChanges\
+0.70 :: T(AtypicalDepressiveDisorder) 
+\f1 \uc0\u8849 
+\f0  Drowsiness\
+\
+# === DysthymicDisorder ===\
+\
+DysthymicDisorder 
+\f1 \uc0\u8849 
+\f0  MentalDisorder\
+DysthymicDisorder 
+\f1 \uc0\u8849 
+\f0  hasDuration \uc0\u8805  "P2Y"\
+\
+0.85 :: T(DysthymicDisorder) 
+\f1 \uc0\u8849 
+\f0  AppetiteChanges\
+0.70 :: T(DysthymicDisorder) 
+\f1 \uc0\u8849 
+\f0  Fatigue\
+0.70 :: T(DysthymicDisorder) 
+\f1 \uc0\u8849 
+\f0  Hypersomnia\
+0.70 :: T(DysthymicDisorder) 
+\f1 \uc0\u8849 
+\f0  Insomnia\
+0.70 :: T(DysthymicDisorder) 
+\f1 \uc0\u8849 
+\f0  LackOfSelfEsteem\
+0.85 :: T(DysthymicDisorder) 
+\f1 \uc0\u8849 
+\f0  LowEnergy\
+0.85 :: T(DysthymicDisorder) 
+\f1 \uc0\u8849 
+\f0  PoorConcentration\
+0.85 :: T(DysthymicDisorder) 
+\f1 \uc0\u8849 
+\f0  SleepDifficulties\
+\
+# === MentalDepression ===\
+\
+MentalDepression 
+\f1 \uc0\u8849 
+\f0  MentalDisorder\
+\
+# === EndogenousDepression ===\
+\
+EndogenousDepression 
+\f1 \uc0\u8849 
+\f0  MentalDisorder\
+\
+# === MDD ===\
+\
+MDD 
+\f1 \uc0\u8849 
+\f0  MentalDisorder\
+\
+0.85 :: T(MDD) 
+\f1 \uc0\u8849 
+\f0  Agitation\
+0.70 :: T(MDD) 
+\f1 \uc0\u8849 
+\f0  Anxiety\
+0.70 :: T(MDD) 
+\f1 \uc0\u8849 
+\f0  Brooding\
+0.85 :: T(MDD) 
+\f1 \uc0\u8849 
+\f0  AppetiteChanges\
+0.70 :: T(MDD) 
+\f1 \uc0\u8849 
+\f0  Constipation\
+0.70 :: T(MDD) 
+\f1 \uc0\u8849 
+\f0  Crying\
+0.70 :: T(MDD) 
+\f1 \uc0\u8849 
+\f0  DisruptionOfMenstrualCycle\
+0.85 :: T(MDD) 
+\f1 \uc0\u8849 
+\f0  Guilt\
+0.70 :: T(MDD) 
+\f1 \uc0\u8849 
+\f0  LackOfSelfEsteem\
+0.95 :: T(MDD) 
+\f1 \uc0\u8849 
+\f0  LossOfInterest\
+0.70 :: T(MDD) 
+\f1 \uc0\u8849 
+\f0  LossOfSexDrive\
+0.85 :: T(MDD) 
+\f1 \uc0\u8849 
+\f0  LowEnergy\
+0.70 :: T(MDD) 
+\f1 \uc0\u8849 
+\f0  NegativeThinking\
+0.70 :: T(MDD) 
+\f1 \uc0\u8849 
+\f0  NeglectAppearence\
+0.85 :: T(MDD) 
+\f1 \uc0\u8849 
+\f0  PoorConcentration\
+0.70 :: T(MDD) 
+\f1 \uc0\u8849 
+\f0  Pessimism\
+0.85 :: T(MDD) 
+\f1 \uc0\u8849 
+\f0  PsychomotorRetardation\
+0.70 :: T(MDD) 
+\f1 \uc0\u8849 
+\f0  Sadness\
+0.85 :: T(MDD) 
+\f1 \uc0\u8849 
+\f0  SuicidalBehavior\
+0.85 :: T(MDD) 
+\f1 \uc0\u8849 
+\f0  SuicidalThoughts\
+\
+# === WithPeripartumOnset (MODIFIER) ===\
+\
+WithPeripartumOnset 
+\f1 \uc0\u8849 
+\f0  MentalDisorder\
+WithPeripartumOnset 
+\f1 \uc0\u8849 
+\f0  onsetDuring 
+\f1 \uc0\u8712 
+\f0  \{Pregnancy, First4WeeksPostpartum\}\
+\
+# === WithMelancholicFeatures (MODIFIER) ===\
+\
+WithMelancholicFeatures 
+\f1 \uc0\u8849 
+\f0  MentalDisorder\
+\
+# === WithSeasonalPattern (MODIFIER) ===\
+\
+WithSeasonalPattern 
+\f1 \uc0\u8849 
+\f0  MentalDisorder\
+WithSeasonalPattern 
+\f1 \uc0\u8849 
+\f0  seasonalTemporalPattern true\
+\
+}
