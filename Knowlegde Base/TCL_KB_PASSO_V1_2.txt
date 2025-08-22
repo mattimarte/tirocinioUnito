@@ -1,0 +1,396 @@
+# TCL KB (Passo) for all Disorders
+# TODO - Riportare Tabella Range Probabilità
+MentalDisorder ≡ Disorder
+Episode ≡ ClinicalEpisode
+Symptom ≡ Finding
+
+# === DepressedMoodEpisode ===
+
+DepressedMoodEpisode ⊑ Episode
+DepressedMoodEpisode ⊑ hasDuration ≥ "P14D"
+DepressedMoodEpisode ⊑ hasCoreSymptom ∈ {DepressedMood}
+
+# ————————————————————————————————————
+
+0.95 :: T(DepressedMoodEpisode) ⊑ Sadness
+0.94 :: T(DepressedMoodEpisode) ⊑ Anhedonia
+0.92 :: T(DepressedMoodEpisode) ⊑ LossOfInterest
+0.91 :: T(DepressedMoodEpisode) ⊑ Insomnia
+0.89 :: T(DepressedMoodEpisode) ⊑ AppetiteChanges
+0.88 :: T(DepressedMoodEpisode) ⊑ WeightChanges
+0.86 :: T(DepressedMoodEpisode) ⊑ Fatigue
+0.85 :: T(DepressedMoodEpisode) ⊑ PoorConcentration
+0.83 :: T(DepressedMoodEpisode) ⊑ Guilt
+0.82 :: T(DepressedMoodEpisode) ⊑ LackOfSelfEsteem
+0.80 :: T(DepressedMoodEpisode) ⊑ PsychomotorRetardation
+0.79 :: T(DepressedMoodEpisode) ⊑ SuicidalThoughts
+0.77 :: T(DepressedMoodEpisode) ⊑ NegativeThinking
+0.76 :: T(DepressedMoodEpisode) ⊑ Agitation
+0.74 :: T(DepressedMoodEpisode) ⊑ LossOfSexDrive
+0.73 :: T(DepressedMoodEpisode) ⊑ Headaches
+0.71 :: T(DepressedMoodEpisode) ⊑ NeglectAppearence
+0.70 :: T(DepressedMoodEpisode) ⊑ Anxiety
+0.68 :: T(DepressedMoodEpisode) ⊑ Hallucinations
+0.67 :: T(DepressedMoodEpisode) ⊑ Hopelessness
+0.65 :: T(DepressedMoodEpisode) ⊑ Fear
+0.64 :: T(DepressedMoodEpisode) ⊑ Anger
+0.62 :: T(DepressedMoodEpisode) ⊑ Isolation
+0.61 :: T(DepressedMoodEpisode) ⊑ SuicidalBehavior
+0.59 :: T(DepressedMoodEpisode) ⊑ PersistentApprehension
+0.58 :: T(DepressedMoodEpisode) ⊑ Hypersomnia
+0.56 :: T(DepressedMoodEpisode) ⊑ Delusions
+
+0.95 :: T(DepressedMoodEpisode) ⊑ ¬ RepetitiveActions
+0.91 :: T(DepressedMoodEpisode) ⊑ ¬ ContaminationConcernsWashing
+0.86 :: T(DepressedMoodEpisode) ⊑ ¬ TraumaticMemories
+0.82 :: T(DepressedMoodEpisode) ⊑ ¬ Flashbacks
+0.77 :: T(DepressedMoodEpisode) ⊑ ¬ Nightmares
+0.73 :: T(DepressedMoodEpisode) ⊑ ¬ Palpitations
+0.68 :: T(DepressedMoodEpisode) ⊑ ¬ ChestPain
+0.64 :: T(DepressedMoodEpisode) ⊑ ¬ Breathlessness
+0.59 :: T(DepressedMoodEpisode) ⊑ ¬ Dizziness
+
+# === MajorDepressiveEpisode ===
+
+MajorDepressiveEpisode ⊑ Episode
+MajorDepressiveEpisode ⊑ hasDuration ≥ "P14D"
+MajorDepressiveEpisode ⊑ hasCoreSymptom ∈ {DepressedMood, Anhedonia, LossOfInterest}
+
+0.95 :: T(MajorDepressiveEpisode) ⊑ Sadness
+0.92 :: T(MajorDepressiveEpisode) ⊑ LossOfInterest
+0.89 :: T(MajorDepressiveEpisode) ⊑ Anhedonia
+0.86 :: T(MajorDepressiveEpisode) ⊑ Insomnia
+0.83 :: T(MajorDepressiveEpisode) ⊑ AppetiteChanges
+0.81 :: T(MajorDepressiveEpisode) ⊑ WeightChanges
+0.78 :: T(MajorDepressiveEpisode) ⊑ Fatigue
+0.75 :: T(MajorDepressiveEpisode) ⊑ PoorConcentration
+0.72 :: T(MajorDepressiveEpisode) ⊑ Guilt
+0.69 :: T(MajorDepressiveEpisode) ⊑ LackOfSelfEsteem
+0.66 :: T(MajorDepressiveEpisode) ⊑ PsychomotorRetardation
+0.63 :: T(MajorDepressiveEpisode) ⊑ SuicidalThoughts
+0.60 :: T(MajorDepressiveEpisode) ⊑ Agitation
+0.57 :: T(MajorDepressiveEpisode) ⊑ SleepDifficulties
+
+# === PanicAttack ===
+
+PanicAttack ⊑ Episode
+PanicAttack ⊑ abruptSurge true
+PanicAttack ⊑ peaksWithin ≤ "PT10M"
+
+0.95 :: T(PanicAttack) ⊑ Palpitations
+0.92 :: T(PanicAttack) ⊑ HeartPalpitations
+0.90 :: T(PanicAttack) ⊑ Sweating
+0.87 :: T(PanicAttack) ⊑ Trembling
+0.84 :: T(PanicAttack) ⊑ Breathlessness
+0.82 :: T(PanicAttack) ⊑ ChestPain
+0.79 :: T(PanicAttack) ⊑ Nausea
+0.76 :: T(PanicAttack) ⊑ AbdominalDistress
+0.73 :: T(PanicAttack) ⊑ Dizziness
+0.71 :: T(PanicAttack) ⊑ Derealization
+0.68 :: T(PanicAttack) ⊑ Depersonalization
+0.65 :: T(PanicAttack) ⊑ Fear
+0.63 :: T(PanicAttack) ⊑ Apprehension
+0.60 :: T(PanicAttack) ⊑ Paresthesias ***
+0.57 :: T(PanicAttack) ⊑ Unease
+
+0.95 :: T(PanicAttack) ⊑ ¬ IntrusiveThoughts
+0.80 :: T(PanicAttack) ⊑ ¬ RepetitiveActions
+
+# === PathologicalAnxiety ===
+
+PathologicalAnxiety ⊑ MentalDisorder
+
+0.95 :: T(PathologicalAnxiety) ⊑ Anxiety
+0.92 :: T(PathologicalAnxiety) ⊑ Dysphoria
+0.89 :: T(PathologicalAnxiety) ⊑ Apprehension
+0.86 :: T(PathologicalAnxiety) ⊑ Unease
+0.83 :: T(PathologicalAnxiety) ⊑ PersistentApprehension
+0.80 :: T(PathologicalAnxiety) ⊑ MuscleTension
+0.77 :: T(PathologicalAnxiety) ⊑ Restlessness
+0.74 :: T(PathologicalAnxiety) ⊑ Ediginess
+0.71 :: T(PathologicalAnxiety) ⊑ PoorConcentration
+0.68 :: T(PathologicalAnxiety) ⊑ Insomnia
+0.65 :: T(PathologicalAnxiety) ⊑ Irritability
+0.62 :: T(PathologicalAnxiety) ⊑ Headaches
+0.59 :: T(PathologicalAnxiety) ⊑ Palpitations
+
+0.95 :: T(PathologicalAnxiety) ⊑ ¬ RepetitiveActions
+0.80 :: T(PathologicalAnxiety) ⊑ ¬ IntrusiveThoughts
+
+# === AcuteStressDisorder ===
+
+AcuteStressDisorder ⊑ MentalDisorder
+
+0.95 :: T(AcuteStressDisorder) ⊑ TraumaticMemories
+0.93 :: T(AcuteStressDisorder) ⊑ Flashbacks
+0.90 :: T(AcuteStressDisorder) ⊑ Nightmares
+0.88 :: T(AcuteStressDisorder) ⊑ Depersonalization
+0.85 :: T(AcuteStressDisorder) ⊑ Derealization
+0.83 :: T(AcuteStressDisorder) ⊑ ReducedAwareness
+0.81 :: T(AcuteStressDisorder) ⊑ Avoidance ***
+0.78 :: T(AcuteStressDisorder) ⊑ Insomnia
+0.76 :: T(AcuteStressDisorder) ⊑ Irritability
+0.73 :: T(AcuteStressDisorder) ⊑ PoorConcentration
+0.71 :: T(AcuteStressDisorder) ⊑ Startle
+0.69 :: T(AcuteStressDisorder) ⊑ Numbing
+0.66 :: T(AcuteStressDisorder) ⊑ Restlessness
+0.64 :: T(AcuteStressDisorder) ⊑ Guilt
+0.61 :: T(AcuteStressDisorder) ⊑ Anxiety
+0.59 :: T(AcuteStressDisorder) ⊑ DissociativeAmnesia
+0.57 :: T(AcuteStressDisorder) ⊑ PersistentApprehension
+
+# === GAD ===
+
+GAD ⊑ MentalDisorder
+GAD ⊑ hasDuration ≥ "P6M"
+GAD ⊑ worryIsDifficultToControl true
+
+0.95 :: T(GAD) ⊑ Anxiety
+0.93 :: T(GAD) ⊑ Apprehension
+0.91 :: T(GAD) ⊑ Concerns
+0.90 :: T(GAD) ⊑ PersistentApprehension
+0.88 :: T(GAD) ⊑ Restlessness
+0.86 :: T(GAD) ⊑ Ediginess
+0.84 :: T(GAD) ⊑ MuscleTension
+0.82 :: T(GAD) ⊑ Insomnia
+0.81 :: T(GAD) ⊑ PoorConcentration
+0.79 :: T(GAD) ⊑ Irritability
+0.77 :: T(GAD) ⊑ Fatigue
+0.75 :: T(GAD) ⊑ Headaches
+0.73 :: T(GAD) ⊑ HeartPalpitations
+0.72 :: T(GAD) ⊑ Palpitations
+0.70 :: T(GAD) ⊑ Nausea
+0.68 :: T(GAD) ⊑ Vomiting
+0.66 :: T(GAD) ⊑ Unease
+0.64 :: T(GAD) ⊑ Trembling
+0.63 :: T(GAD) ⊑ AppetiteChanges
+0.61 :: T(GAD) ⊑ Diarrhea
+0.59 :: T(GAD) ⊑ Fear
+0.57 :: T(GAD) ⊑ Nervousness
+
+0.95 :: T(GAD) ⊑ ¬ RepetitiveActions
+0.85 :: T(GAD) ⊑ ¬ ContaminationConcernsWashing
+0.75 :: T(GAD) ⊑ ¬ TraumaticMemories
+0.65 :: T(GAD) ⊑ ¬ Flashbacks
+
+# === ObsessiveCompulsiveDisorder ===
+
+ObsessiveCompulsiveDisorder ⊑ MentalDisorder
+
+0.95 :: T(ObsessiveCompulsiveDisorder) ⊑ IntrusiveThoughts
+0.87 :: T(ObsessiveCompulsiveDisorder) ⊑ RepetitiveActions
+0.79 :: T(ObsessiveCompulsiveDisorder) ⊑ ContaminationConcernsWashing
+0.71 :: T(ObsessiveCompulsiveDisorder) ⊑ Anxiety
+0.63 :: T(ObsessiveCompulsiveDisorder) ⊑ Concerns
+
+0.95 :: T(ObsessiveCompulsiveDisorder) ⊑ ¬ TraumaticMemories
+0.85 :: T(ObsessiveCompulsiveDisorder) ⊑ ¬ Flashbacks
+0.75 :: T(ObsessiveCompulsiveDisorder) ⊑ ¬ Nightmares
+0.65 :: T(ObsessiveCompulsiveDisorder) ⊑ ¬ PersistentApprehension
+
+# === PanicDisorder ===
+
+PanicDisorder ⊑ MentalDisorder
+
+0.95 :: T(PanicDisorder) ⊑ Palpitations
+0.93 :: T(PanicDisorder) ⊑ HeartPalpitations
+0.90 :: T(PanicDisorder) ⊑ Sweating
+0.88 :: T(PanicDisorder) ⊑ Trembling
+0.85 :: T(PanicDisorder) ⊑ Breathlessness
+0.83 :: T(PanicDisorder) ⊑ ChestPain
+0.80 :: T(PanicDisorder) ⊑ Choking
+0.78 :: T(PanicDisorder) ⊑ Dizziness
+0.75 :: T(PanicDisorder) ⊑ Depersonalization
+0.73 :: T(PanicDisorder) ⊑ Fear
+0.70 :: T(PanicDisorder) ⊑ Apprehension
+0.68 :: T(PanicDisorder) ⊑ Avoidance ***
+0.65 :: T(PanicDisorder) ⊑ Insomnia
+0.63 :: T(PanicDisorder) ⊑ Anxiety
+0.60 :: T(PanicDisorder) ⊑ Concerns
+0.58 :: T(PanicDisorder) ⊑ AbdominalDistress
+0.55 :: T(PanicDisorder) ⊑ Nausea
+
+0.95 :: T(PanicDisorder) ⊑ ¬ IntrusiveThoughts
+0.80 :: T(PanicDisorder) ⊑ ¬ TraumaticMemories
+0.75 :: T(PanicDisorder) ⊑ ¬ Flashbacks
+
+# === SocialPhobia ===
+
+SocialPhobia ⊑ MentalDisorder
+SocialPhobia ⊑ markedFearOfSocialScrutiny true
+SocialPhobia ⊑ hasDuration ≥ "P6M"
+
+0.95 :: T(SocialPhobia) ⊑ Anxiety
+0.91 :: T(SocialPhobia) ⊑ Avoidance
+0.87 :: T(SocialPhobia) ⊑ Blushing
+0.83 :: T(SocialPhobia) ⊑ Sweating
+0.79 :: T(SocialPhobia) ⊑ Palpitations
+0.75 :: T(SocialPhobia) ⊑ MuscleTension
+0.71 :: T(SocialPhobia) ⊑ Confusion
+0.67 :: T(SocialPhobia) ⊑ AbdominalDistress
+0.63 :: T(SocialPhobia) ⊑ Diarrhea
+0.59 :: T(SocialPhobia) ⊑ Fear
+
+0.95 :: T(SocialPhobia) ⊑ ¬ TraumaticMemories
+0.85 :: T(SocialPhobia) ⊑ ¬ Flashbacks
+0.75 :: T(SocialPhobia) ⊑ ¬ IntrusiveThoughts
+0.65 :: T(SocialPhobia) ⊑ ¬ Compulsions
+
+# === PostTraumaticStressDisorder ===
+
+PostTraumaticStressDisorder ⊑ MentalDisorder
+PostTraumaticStressDisorder ⊑ traumaExposure true
+PostTraumaticStressDisorder ⊑ hasDuration ≥ "P1M"
+
+0.95 :: T(PostTraumaticStressDisorder) ⊑ TraumaticMemories
+0.91 :: T(PostTraumaticStressDisorder) ⊑ Flashbacks
+0.87 :: T(PostTraumaticStressDisorder) ⊑ Nightmares
+0.83 :: T(PostTraumaticStressDisorder) ⊑ Avoidance
+0.79 :: T(PostTraumaticStressDisorder) ⊑ Numbing
+0.75 :: T(PostTraumaticStressDisorder) ⊑ IntenseStartleExperience
+0.71 :: T(PostTraumaticStressDisorder) ⊑ Insomnia
+0.67 :: T(PostTraumaticStressDisorder) ⊑ Irritability
+0.63 :: T(PostTraumaticStressDisorder) ⊑ PoorConcentration
+0.59 :: T(PostTraumaticStressDisorder) ⊑ Anxiety
+
+0.95 :: T(PostTraumaticStressDisorder) ⊑ ¬ RepetitiveActions
+0.80 :: T(PostTraumaticStressDisorder) ⊑ ¬ ContaminationConcernsWashing
+0.75 :: T(PostTraumaticStressDisorder) ⊑ ¬ PersistentApprehension
+
+# === SeparationAnxietyDisorder ===
+
+SeparationAnxietyDisorder ⊑ MentalDisorder
+
+0.95 :: T(SeparationAnxietyDisorder) ⊑ Anxiety
+0.89 :: T(SeparationAnxietyDisorder) ⊑ Fear
+0.84 :: T(SeparationAnxietyDisorder) ⊑ PersistentApprehension
+0.78 :: T(SeparationAnxietyDisorder) ⊑ Palpitations
+0.72 :: T(SeparationAnxietyDisorder) ⊑ Sweating
+0.67 :: T(SeparationAnxietyDisorder) ⊑ AbdominalDistress
+0.61 :: T(SeparationAnxietyDisorder) ⊑ Diarrhea
+
+0.95 :: T(SeparationAnxietyDisorder) ⊑ ¬ TraumaticMemories
+0.85 :: T(SeparationAnxietyDisorder) ⊑ ¬ Flashbacks
+0.75 :: T(SeparationAnxietyDisorder) ⊑ ¬ IntrusiveThoughts
+0.65 :: T(SeparationAnxietyDisorder) ⊑ ¬ Compulsions
+
+# === SubstanceInducedAnxietyDisorder ===
+
+SubstanceInducedAnxietyDisorder ⊑ MentalDisorder
+
+0.95 :: T(SubstanceInducedAnxietyDisorder) ⊑ Palpitations
+0.88 :: T(SubstanceInducedAnxietyDisorder) ⊑ Sweating
+0.82 :: T(SubstanceInducedAnxietyDisorder) ⊑ Trembling
+0.75 :: T(SubstanceInducedAnxietyDisorder) ⊑ Anxiety
+0.68 :: T(SubstanceInducedAnxietyDisorder) ⊑ Nausea
+0.62 :: T(SubstanceInducedAnxietyDisorder) ⊑ Dizziness
+
+# === PersistentDepressiveDisorder ===
+
+PersistentDepressiveDisorder ⊑ MentalDisorder
+PersistentDepressiveDisorder ⊑ hasDuration ≥ "P2Y"
+
+0.95 :: T(PersistentDepressiveDisorder) ⊑ AppetiteChanges
+0.90 :: T(PersistentDepressiveDisorder) ⊑ Fatigue
+0.85 :: T(PersistentDepressiveDisorder) ⊑ Hypersomnia
+0.80 :: T(PersistentDepressiveDisorder) ⊑ Insomnia
+0.75 :: T(PersistentDepressiveDisorder) ⊑ LackOfSelfEsteem
+0.70 :: T(PersistentDepressiveDisorder) ⊑ LowEnergy
+0.65 :: T(PersistentDepressiveDisorder) ⊑ PoorConcentration
+0.60 :: T(PersistentDepressiveDisorder) ⊑ SleepDifficulties
+
+# === MDD ===
+
+MDD ⊑ MentalDisorder
+
+0.95 :: T(MDD) ⊑ Sadness
+0.93 :: T(MDD) ⊑ LossOfInterest
+0.91 :: T(MDD) ⊑ Anxiety
+0.89 :: T(MDD) ⊑ Brooding
+0.87 :: T(MDD) ⊑ NegativeThinking
+0.86 :: T(MDD) ⊑ AppetiteChanges
+0.84 :: T(MDD) ⊑ Insomnia
+0.82 :: T(MDD) ⊑ Fatigue
+0.80 :: T(MDD) ⊑ PoorConcentration
+0.78 :: T(MDD) ⊑ PsychomotorRetardation
+0.76 :: T(MDD) ⊑ Guilt
+0.74 :: T(MDD) ⊑ SuicidalThoughts
+0.72 :: T(MDD) ⊑ SuicidalBehavior
+0.70 :: T(MDD) ⊑ Agitation
+0.68 :: T(MDD) ⊑ Constipation
+0.67 :: T(MDD) ⊑ Crying
+0.65 :: T(MDD) ⊑ DisruptionOfMenstrualCycle
+0.63 :: T(MDD) ⊑ LackOfSelfEsteem
+0.61 :: T(MDD) ⊑ LossOfSexDrive
+0.59 :: T(MDD) ⊑ NeglectAppearence
+0.57 :: T(MDD) ⊑ Pessimism
+
+# === WithPeripartumOnset (MODIFIER) ===
+
+WithPeripartumOnset ⊑ MentalDisorder
+WithPeripartumOnset ⊑ onsetDuring ∈ {Pregnancy, First4WeeksPostpartum}
+
+0.95 :: T(WithPeripartumOnset) ⊑ Anxiety
+0.87 :: T(WithPeripartumOnset) ⊑ SleepDifficulties
+0.79 :: T(WithPeripartumOnset) ⊑ Fatigue
+0.71 :: T(WithPeripartumOnset) ⊑ Guilt
+0.63 :: T(WithPeripartumOnset) ⊑ AppetiteChanges
+
+# === WithMelancholicFeatures (MODIFIER) ===
+
+WithMelancholicFeatures ⊑ MentalDisorder
+
+0.95 :: T(WithMelancholicFeatures) ⊑ Anhedonia
+0.90 :: T(WithMelancholicFeatures) ⊑ Insomnia
+0.85 :: T(WithMelancholicFeatures) ⊑ PsychomotorRetardation
+0.80 :: T(WithMelancholicFeatures) ⊑ Agitation
+0.75 :: T(WithMelancholicFeatures) ⊑ AppetiteChanges
+0.70 :: T(WithMelancholicFeatures) ⊑ WeightChanges
+0.65 :: T(WithMelancholicFeatures) ⊑ Guilt
+0.60 :: T(WithMelancholicFeatures) ⊑ LossOfInterest
+
+0.95 :: T(WithMelancholicFeatures) ⊑ ¬ Hypersomnia
+
+# === WithSeasonalPattern (MODIFIER) ===
+
+WithSeasonalPattern ⊑ MentalDisorder
+WithSeasonalPattern ⊑ seasonalTemporalPattern true
+
+0.95 :: T(WithSeasonalPattern) ⊑ Hypersomnia
+0.89 :: T(WithSeasonalPattern) ⊑ AppetiteChanges
+0.84 :: T(WithSeasonalPattern) ⊑ WeightChanges
+0.78 :: T(WithSeasonalPattern) ⊑ Fatigue
+0.72 :: T(WithSeasonalPattern) ⊑ Insomnia
+0.67 :: T(WithSeasonalPattern) ⊑ Pessimism
+0.61 :: T(WithSeasonalPattern) ⊑ PoorConcentration
+
+# === WithMixedFeatures ===
+
+WithMixedFeatures ⊑ Episode
+
+0.95 :: T(WithMixedFeatures) ⊑ Sadness
+0.91 :: T(WithMixedFeatures) ⊑ LossOfInterest
+0.86 :: T(WithMixedFeatures) ⊑ Fatigue
+0.82 :: T(WithMixedFeatures) ⊑ PsychomotorRetardation
+0.77 :: T(WithMixedFeatures) ⊑ Guilt
+0.73 :: T(WithMixedFeatures) ⊑ SuicidalThoughts
+0.69 :: T(WithMixedFeatures) ⊑ Irritability
+0.64 :: T(WithMixedFeatures) ⊑ Agitation
+0.60 :: T(WithMixedFeatures) ⊑ Insomnia
+
+0.95 :: T(WithMixedFeatures) ⊑ ¬ RepetitiveActions
+0.80 :: T(WithMixedFeatures) ⊑ ¬ ContaminationConcernsWashing
+
+# === WithAtypicalFeatures ===
+
+WithAtypicalFeatures ⊑ MentalDisorder
+
+0.95 :: T(WithAtypicalFeatures) ⊑ AppetiteChanges
+0.88 :: T(WithAtypicalFeatures) ⊑ WeightChanges
+0.82 :: T(WithAtypicalFeatures) ⊑ Hypersomnia
+0.75 :: T(WithAtypicalFeatures) ⊑ Drowsiness
+0.68 :: T(WithAtypicalFeatures) ⊑ Anhedonia
+0.62 :: T(WithAtypicalFeatures) ⊑ Fatigue
+
+0.95 :: T(WithAtypicalFeatures) ⊑ ¬ Insomnia
+0.80 :: T(WithAtypicalFeatures) ⊑ ¬ PsychomotorRetardation
