@@ -1,5 +1,23 @@
-# TCL KB (Passo) for all Disorders
-# TODO - Riportare Tabella Range Probabilità
+# TCL KB (steps) for all Disorders
+#  - DepressedMoodEpisode (DME)             | r: 0.015
+#  - MajorDepressiveEpisode (MDE)           | r: 0.029
+#  - PanicAttack                            | r: 0.027
+#  - PathologicalAnxiety (PA)               | r: 0.03
+#  - AcuteStressDisorder (ASD)              | r: 0.024
+#  - GeneralizedAnxietyDisorder (GAD)       | r: 0.018
+#  - ObsessiveCompulsiveDisorder (OCD)      | r: 0.08
+#  - PanicDisorder (PD)                     | r: 0.024
+#  - SocialPhobia (SP)                      | r: 0.04
+#  - PostTraumaticStressDisorder (PTSD)     | r: 0.04
+#  - SeparationAnxietyDisorder (SAD)        | r: 0.057
+#  - SubstanceInducedAnxietyDisorder (SIAD) | r: 0.067
+#  - PersistentDepressiveDisorder (PDD)     | r: 0.05
+#  - MajorDepressiveDisorder (MDD)          | r: 0.019
+#  - WithPeripartumOnset (WPO)              | r: 0.08
+#  - WithMelancholicFeatures (WMEF)         | r: 0.05
+#  - WithSeasonalPattern (WSP)              | r: 0.057
+#  - WithMixedFeatures (WMIF)               | r: 0.044
+#  - WithAtypicalFeatures (WAF)             | r: 0.067
 MentalDisorder ≡ Disorder
 Episode ≡ ClinicalEpisode
 Symptom ≡ Finding
