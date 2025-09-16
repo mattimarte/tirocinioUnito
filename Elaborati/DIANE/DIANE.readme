@@ -1,0 +1,19 @@
+DIANE: Dynamic reclassIfication system for ANxiety and dEpression disorders
+
+------------------------------------------------------------------------------------------
+
+#Module 1 - Generation of new disorders
+
+- Description: the tool generates the input file for module CoCoS, able to generate novel disorders
+by combining the prototypes of two existing ones by exploiting the logic TCL.
+Generated file will contain all the properties of prototypes of the two starting disorders (HEAD and MODIFIER)
+
+- Folder: ./Sistema di raccomandazione
+
+- Prototypical properties of the existing disorders in folder "disorders_for_cocos"
+
+
+- To run the generation of the input file for CoCoS: python3 DisordersCombinator.py disorder1 disorder2
+    Example : python3 DisordersCombinator.py mdd wpo
+
+- Output folder: "prototipi"
