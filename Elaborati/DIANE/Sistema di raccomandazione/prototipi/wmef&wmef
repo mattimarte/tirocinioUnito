@@ -1,0 +1,45 @@
+#Title composizione
+Title : wmef-wmef
+
+#Concetto Principale
+Head Concept Name : wmef
+
+#Concetto Modificatore
+Modifier Concept Name : wmef
+
+head, Anhedonia:              0.95
+head, Insomnia:               0.90
+head, PsychomotorRetardation: 0.85
+head, Agitation:              0.80
+head, AppetiteChanges:        0.75
+head, WeightChanges:          0.70
+head, Guilt:                  0.65
+head, LossOfInterest:         0.60
+
+modifier, Anhedonia:              0.95
+modifier, Insomnia:               0.90
+modifier, PsychomotorRetardation: 0.85
+modifier, Agitation:              0.80
+modifier, AppetiteChanges:        0.75
+modifier, WeightChanges:          0.70
+modifier, Guilt:                  0.65
+modifier, LossOfInterest:         0.60
+
+T(modifier), Anhedonia, 0.95
+T(modifier), Insomnia, 0.9
+T(modifier), PsychomotorRetardation, 0.85
+T(modifier), Agitation, 0.8
+T(modifier), AppetiteChanges, 0.75
+T(modifier), WeightChanges, 0.7
+T(modifier), Guilt, 0.65
+T(modifier), LossOfInterest, 0.6
+
+T(head), Anhedonia, 0.95
+T(head), Insomnia, 0.9
+T(head), PsychomotorRetardation, 0.85
+T(head), Agitation, 0.8
+T(head), AppetiteChanges, 0.75
+T(head), WeightChanges, 0.7
+T(head), Guilt, 0.65
+T(head), LossOfInterest, 0.6
+

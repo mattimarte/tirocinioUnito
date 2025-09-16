@@ -1,0 +1,45 @@
+#Title composizione
+Title : siad-ptsd
+
+#Concetto Principale
+Head Concept Name : siad
+
+#Concetto Modificatore
+Modifier Concept Name : ptsd
+
+head, Palpitations:   0.95
+head, Sweating:       0.88
+head, Trembling:      0.82
+head, Anxiety:        0.75
+head, Nausea:         0.68
+head, Dizziness:      0.62
+
+modifier, TraumaticMemories:          0.95
+modifier, Flashbacks:                 0.91
+modifier, Nightmares:                 0.87
+modifier, Avoidance:                  0.83
+modifier, Numbing:                    0.79
+modifier, IntenseStartleExperience:   0.75
+modifier, Insomnia:                   0.71
+modifier, Irritability:               0.67
+modifier, PoorConcentration:          0.63
+modifier, Anxiety:                    0.59
+
+T(modifier), TraumaticMemories, 0.95
+T(modifier), Flashbacks, 0.91
+T(modifier), Nightmares, 0.87
+T(modifier), Avoidance, 0.83
+T(modifier), Numbing, 0.79
+T(modifier), IntenseStartleExperience, 0.75
+T(modifier), Insomnia, 0.71
+T(modifier), Irritability, 0.67
+T(modifier), PoorConcentration, 0.63
+T(modifier), Anxiety, 0.59
+
+T(head), Palpitations, 0.95
+T(head), Sweating, 0.88
+T(head), Trembling, 0.82
+T(head), Anxiety, 0.75
+T(head), Nausea, 0.68
+T(head), Dizziness, 0.62
+

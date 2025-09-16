@@ -1,0 +1,47 @@
+#Title composizione
+Title : ptsd-sad
+
+#Concetto Principale
+Head Concept Name : ptsd
+
+#Concetto Modificatore
+Modifier Concept Name : sad
+
+head, TraumaticMemories:          0.95
+head, Flashbacks:                 0.91
+head, Nightmares:                 0.87
+head, Avoidance:                  0.83
+head, Numbing:                    0.79
+head, IntenseStartleExperience:   0.75
+head, Insomnia:                   0.71
+head, Irritability:               0.67
+head, PoorConcentration:          0.63
+head, Anxiety:                    0.59
+
+modifier, Anxiety:                0.95
+modifier, Fear:                   0.89
+modifier, PersistentApprehension: 0.84
+modifier, Palpitations:           0.78
+modifier, Sweating:               0.72
+modifier, AbdominalDistress:      0.67
+modifier, Diarrhea:               0.61
+
+T(modifier), Anxiety, 0.95
+T(modifier), Fear, 0.89
+T(modifier), PersistentApprehension, 0.84
+T(modifier), Palpitations, 0.78
+T(modifier), Sweating, 0.72
+T(modifier), AbdominalDistress, 0.67
+T(modifier), Diarrhea, 0.61
+
+T(head), TraumaticMemories, 0.95
+T(head), Flashbacks, 0.91
+T(head), Nightmares, 0.87
+T(head), Avoidance, 0.83
+T(head), Numbing, 0.79
+T(head), IntenseStartleExperience, 0.75
+T(head), Insomnia, 0.71
+T(head), Irritability, 0.67
+T(head), PoorConcentration, 0.63
+T(head), Anxiety, 0.59
+

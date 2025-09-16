@@ -1,0 +1,87 @@
+#Title composizione
+Title : pattack-gad
+
+#Concetto Principale
+Head Concept Name : pattack
+
+#Concetto Modificatore
+Modifier Concept Name : gad
+
+head, Palpitations:       0.95
+head, HeartPalpitations:  0.92
+head, Sweating:           0.90
+head, Trembling:          0.87
+head, Breathlessness:     0.84
+head, ChestPain:          0.82
+head, Nausea:             0.79
+head, AbdominalDistress:  0.76
+head, Dizziness:          0.73
+head, Derealization:      0.71
+head, Depersonalization:  0.68
+head, Fear:               0.65
+head, Apprehension:       0.63
+head, Paresthesias:       0.60
+head, Unease:             0.57
+
+modifier, Anxiety:                0.95
+modifier, Apprehension:           0.93
+modifier, Concerns:               0.91
+modifier, PersistentApprehension: 0.90
+modifier, Restlessness:           0.88
+modifier, Ediginess:              0.86
+modifier, MuscleTension:          0.84
+modifier, Insomnia:               0.82
+modifier, PoorConcentration:      0.81
+modifier, Irritability:           0.79
+modifier, Fatigue:                0.77
+modifier, Headaches:              0.75
+modifier, HeartPalpitations:      0.73
+modifier, Palpitations:           0.72
+modifier, Nausea:                 0.70
+modifier, Vomiting:               0.68
+modifier, Unease:                 0.66
+modifier, Trembling:              0.64
+modifier, AppetiteChanges:        0.63
+modifier, Diarrhea:               0.61
+modifier, Fear:                   0.59
+modifier, Nervousness:            0.57
+
+T(modifier), Anxiety, 0.95
+T(modifier), Apprehension, 0.93
+T(modifier), Concerns, 0.91
+T(modifier), PersistentApprehension, 0.9
+T(modifier), Restlessness, 0.88
+T(modifier), Ediginess, 0.86
+T(modifier), MuscleTension, 0.84
+T(modifier), Insomnia, 0.82
+T(modifier), PoorConcentration, 0.81
+T(modifier), Irritability, 0.79
+T(modifier), Fatigue, 0.77
+T(modifier), Headaches, 0.75
+T(modifier), HeartPalpitations, 0.73
+T(modifier), Palpitations, 0.72
+T(modifier), Nausea, 0.7
+T(modifier), Vomiting, 0.68
+T(modifier), Unease, 0.66
+T(modifier), Trembling, 0.64
+T(modifier), AppetiteChanges, 0.63
+T(modifier), Diarrhea, 0.61
+T(modifier), Fear, 0.59
+T(modifier), Nervousness, 0.57
+
+T(head), Palpitations, 0.95
+T(head), HeartPalpitations, 0.92
+T(head), Sweating, 0.9
+T(head), Trembling, 0.87
+T(head), Breathlessness, 0.84
+T(head), ChestPain, 0.82
+T(head), Nausea, 0.79
+T(head), AbdominalDistress, 0.76
+T(head), Dizziness, 0.73
+T(head), Derealization, 0.71
+T(head), Depersonalization, 0.68
+T(head), Fear, 0.65
+T(head), Apprehension, 0.63
+T(head), Paresthesias, 0.6
+T(head), Unease, 0.57
+

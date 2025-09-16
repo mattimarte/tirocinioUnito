@@ -1,0 +1,49 @@
+#Title composizione
+Title : ptsd-pdd
+
+#Concetto Principale
+Head Concept Name : ptsd
+
+#Concetto Modificatore
+Modifier Concept Name : pdd
+
+head, TraumaticMemories:          0.95
+head, Flashbacks:                 0.91
+head, Nightmares:                 0.87
+head, Avoidance:                  0.83
+head, Numbing:                    0.79
+head, IntenseStartleExperience:   0.75
+head, Insomnia:                   0.71
+head, Irritability:               0.67
+head, PoorConcentration:          0.63
+head, Anxiety:                    0.59
+
+modifier, AppetiteChanges:    0.95
+modifier, Fatigue:            0.90
+modifier, Hypersomnia:        0.85
+modifier, Insomnia:           0.80
+modifier, LackOfSelfEsteem:   0.75
+modifier, LowEnergy:          0.70
+modifier, PoorConcentration:  0.65
+modifier, SleepDifficulties:  0.60
+
+T(modifier), AppetiteChanges, 0.95
+T(modifier), Fatigue, 0.9
+T(modifier), Hypersomnia, 0.85
+T(modifier), Insomnia, 0.8
+T(modifier), LackOfSelfEsteem, 0.75
+T(modifier), LowEnergy, 0.7
+T(modifier), PoorConcentration, 0.65
+T(modifier), SleepDifficulties, 0.6
+
+T(head), TraumaticMemories, 0.95
+T(head), Flashbacks, 0.91
+T(head), Nightmares, 0.87
+T(head), Avoidance, 0.83
+T(head), Numbing, 0.79
+T(head), IntenseStartleExperience, 0.75
+T(head), Insomnia, 0.71
+T(head), Irritability, 0.67
+T(head), PoorConcentration, 0.63
+T(head), Anxiety, 0.59
+

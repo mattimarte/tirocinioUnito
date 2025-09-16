@@ -1,0 +1,89 @@
+#Title composizione
+Title : asd-mdd
+
+#Concetto Principale
+Head Concept Name : asd
+
+#Concetto Modificatore
+Modifier Concept Name : mdd
+
+head, TraumaticMemories:      0.95
+head, Flashbacks:             0.93
+head, Nightmares:             0.90
+head, Depersonalization:      0.88
+head, Derealization:          0.85
+head, ReducedAwareness:       0.83
+head, Avoidance:              0.81
+head, Insomnia:               0.78
+head, Irritability:           0.76
+head, PoorConcentration:      0.73
+head, Startle:                0.71
+head, Numbing:                0.69
+head, Restlessness:           0.66
+head, Guilt:                  0.64
+head, Anxiety:                0.61
+head, DissociativeAmnesia:    0.59
+head, PersistentApprehension: 0.57
+
+modifier, Sadness:                    0.95
+modifier, LossOfInterest:             0.93
+modifier, Anxiety:                    0.91
+modifier, Brooding:                   0.89
+modifier, NegativeThinking:           0.87
+modifier, AppetiteChanges:            0.86
+modifier, Insomnia:                   0.84
+modifier, Fatigue:                    0.82
+modifier, PoorConcentration:          0.80
+modifier, PsychomotorRetardation:     0.78
+modifier, Guilt:                      0.76
+modifier, SuicidalThoughts:           0.74
+modifier, SuicidalBehavior:           0.72
+modifier, Agitation:                  0.70
+modifier, Constipation:               0.68
+modifier, Crying:                     0.67
+modifier, DisruptionOfMenstrualCycle: 0.65
+modifier, LackOfSelfEsteem:           0.63
+modifier, LossOfSexDrive:             0.61
+modifier, NeglectAppearence:          0.59
+modifier, Pessimism:                  0.57
+
+T(modifier), Sadness, 0.95
+T(modifier), LossOfInterest, 0.93
+T(modifier), Anxiety, 0.91
+T(modifier), Brooding, 0.89
+T(modifier), NegativeThinking, 0.87
+T(modifier), AppetiteChanges, 0.86
+T(modifier), Insomnia, 0.84
+T(modifier), Fatigue, 0.82
+T(modifier), PoorConcentration, 0.8
+T(modifier), PsychomotorRetardation, 0.78
+T(modifier), Guilt, 0.76
+T(modifier), SuicidalThoughts, 0.74
+T(modifier), SuicidalBehavior, 0.72
+T(modifier), Agitation, 0.7
+T(modifier), Constipation, 0.68
+T(modifier), Crying, 0.67
+T(modifier), DisruptionOfMenstrualCycle, 0.65
+T(modifier), LackOfSelfEsteem, 0.63
+T(modifier), LossOfSexDrive, 0.61
+T(modifier), NeglectAppearence, 0.59
+T(modifier), Pessimism, 0.57
+
+T(head), TraumaticMemories, 0.95
+T(head), Flashbacks, 0.93
+T(head), Nightmares, 0.9
+T(head), Depersonalization, 0.88
+T(head), Derealization, 0.85
+T(head), ReducedAwareness, 0.83
+T(head), Avoidance, 0.81
+T(head), Insomnia, 0.78
+T(head), Irritability, 0.76
+T(head), PoorConcentration, 0.73
+T(head), Startle, 0.71
+T(head), Numbing, 0.69
+T(head), Restlessness, 0.66
+T(head), Guilt, 0.64
+T(head), Anxiety, 0.61
+T(head), DissociativeAmnesia, 0.59
+T(head), PersistentApprehension, 0.57
+

@@ -1,0 +1,37 @@
+#Title composizione
+Title : waf-waf
+
+#Concetto Principale
+Head Concept Name : waf
+
+#Concetto Modificatore
+Modifier Concept Name : waf
+
+head, AppetiteChanges:    0.95
+head, WeightChanges:      0.88
+head, Hypersomnia:        0.82
+head, Drowsiness:         0.75
+head, Anhedonia:          0.68
+head, Fatigue:            0.62
+
+modifier, AppetiteChanges:    0.95
+modifier, WeightChanges:      0.88
+modifier, Hypersomnia:        0.82
+modifier, Drowsiness:         0.75
+modifier, Anhedonia:          0.68
+modifier, Fatigue:            0.62
+
+T(modifier), AppetiteChanges, 0.95
+T(modifier), WeightChanges, 0.88
+T(modifier), Hypersomnia, 0.82
+T(modifier), Drowsiness, 0.75
+T(modifier), Anhedonia, 0.68
+T(modifier), Fatigue, 0.62
+
+T(head), AppetiteChanges, 0.95
+T(head), WeightChanges, 0.88
+T(head), Hypersomnia, 0.82
+T(head), Drowsiness, 0.75
+T(head), Anhedonia, 0.68
+T(head), Fatigue, 0.62
+

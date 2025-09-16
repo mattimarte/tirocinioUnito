@@ -1,0 +1,93 @@
+#Title composizione
+Title : dme-pa
+
+#Concetto Principale
+Head Concept Name : dme
+
+#Concetto Modificatore
+Modifier Concept Name : pa
+
+head, Sadness:                0.95
+head, Anhedonia:              0.94
+head, LossOfInterest:         0.92
+head, Insomnia:               0.91
+head, AppetiteChanges:        0.89
+head, WeightChanges:          0.88
+head, Fatigue:                0.86
+head, PoorConcentration:      0.85
+head, Guilt:                  0.83
+head, LackOfSelfEsteem:       0.82
+head, PsychomotorRetardation: 0.80
+head, SuicidalThoughts:       0.79
+head, NegativeThinking:       0.77
+head, Agitation:              0.76
+head, LossOfSexDrive:         0.74
+head, Headaches:              0.73
+head, NeglectAppearence:      0.71
+head, Anxiety:                0.70
+head, Hallucinations:         0.68
+head, Hopelessness:           0.67
+head, Fear:                   0.65
+head, Anger:                  0.64
+head, Isolation:              0.62
+head, SuicidalBehavior:       0.61
+head, PersistentApprehension: 0.59
+head, Hypersomnia:            0.58
+head, Delusions:              0.56
+
+modifier, Anxiety:                0.95
+modifier, Dysphoria:              0.92
+modifier, Apprehension:           0.89
+modifier, Unease:                 0.86
+modifier, PersistentApprehension: 0.83
+modifier, MuscleTension:          0.80
+modifier, Restlessness:           0.77
+modifier, Ediginess:              0.74
+modifier, PoorConcentration:      0.71
+modifier, Insomnia:               0.68
+modifier, Irritability:           0.65
+modifier, Headaches:              0.62
+modifier, Palpitations:           0.59
+
+T(modifier), Anxiety, 0.95
+T(modifier), Dysphoria, 0.92
+T(modifier), Apprehension, 0.89
+T(modifier), Unease, 0.86
+T(modifier), PersistentApprehension, 0.83
+T(modifier), MuscleTension, 0.8
+T(modifier), Restlessness, 0.77
+T(modifier), Ediginess, 0.74
+T(modifier), PoorConcentration, 0.71
+T(modifier), Insomnia, 0.68
+T(modifier), Irritability, 0.65
+T(modifier), Headaches, 0.62
+T(modifier), Palpitations, 0.59
+
+T(head), Sadness, 0.95
+T(head), Anhedonia, 0.94
+T(head), LossOfInterest, 0.92
+T(head), Insomnia, 0.91
+T(head), AppetiteChanges, 0.89
+T(head), WeightChanges, 0.88
+T(head), Fatigue, 0.86
+T(head), PoorConcentration, 0.85
+T(head), Guilt, 0.83
+T(head), LackOfSelfEsteem, 0.82
+T(head), PsychomotorRetardation, 0.8
+T(head), SuicidalThoughts, 0.79
+T(head), NegativeThinking, 0.77
+T(head), Agitation, 0.76
+T(head), LossOfSexDrive, 0.74
+T(head), Headaches, 0.73
+T(head), NeglectAppearence, 0.71
+T(head), Anxiety, 0.7
+T(head), Hallucinations, 0.68
+T(head), Hopelessness, 0.67
+T(head), Fear, 0.65
+T(head), Anger, 0.64
+T(head), Isolation, 0.62
+T(head), SuicidalBehavior, 0.61
+T(head), PersistentApprehension, 0.59
+T(head), Hypersomnia, 0.58
+T(head), Delusions, 0.56
+

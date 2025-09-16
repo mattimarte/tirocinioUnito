@@ -1,0 +1,63 @@
+#Title composizione
+Title : sp-pattack
+
+#Concetto Principale
+Head Concept Name : sp
+
+#Concetto Modificatore
+Modifier Concept Name : pattack
+
+head, Anxiety:            0.95
+head, Avoidance:          0.91
+head, Blushing:           0.87
+head, Sweating:           0.83
+head, Palpitations:       0.79
+head, MuscleTension:      0.75
+head, Confusion:          0.71
+head, AbdominalDistress:  0.67
+head, Diarrhea:           0.63
+head, Fear:               0.59
+
+modifier, Palpitations:       0.95
+modifier, HeartPalpitations:  0.92
+modifier, Sweating:           0.90
+modifier, Trembling:          0.87
+modifier, Breathlessness:     0.84
+modifier, ChestPain:          0.82
+modifier, Nausea:             0.79
+modifier, AbdominalDistress:  0.76
+modifier, Dizziness:          0.73
+modifier, Derealization:      0.71
+modifier, Depersonalization:  0.68
+modifier, Fear:               0.65
+modifier, Apprehension:       0.63
+modifier, Paresthesias:       0.60
+modifier, Unease:             0.57
+
+T(modifier), Palpitations, 0.95
+T(modifier), HeartPalpitations, 0.92
+T(modifier), Sweating, 0.9
+T(modifier), Trembling, 0.87
+T(modifier), Breathlessness, 0.84
+T(modifier), ChestPain, 0.82
+T(modifier), Nausea, 0.79
+T(modifier), AbdominalDistress, 0.76
+T(modifier), Dizziness, 0.73
+T(modifier), Derealization, 0.71
+T(modifier), Depersonalization, 0.68
+T(modifier), Fear, 0.65
+T(modifier), Apprehension, 0.63
+T(modifier), Paresthesias, 0.6
+T(modifier), Unease, 0.57
+
+T(head), Anxiety, 0.95
+T(head), Avoidance, 0.91
+T(head), Blushing, 0.87
+T(head), Sweating, 0.83
+T(head), Palpitations, 0.79
+T(head), MuscleTension, 0.75
+T(head), Confusion, 0.71
+T(head), AbdominalDistress, 0.67
+T(head), Diarrhea, 0.63
+T(head), Fear, 0.59
+

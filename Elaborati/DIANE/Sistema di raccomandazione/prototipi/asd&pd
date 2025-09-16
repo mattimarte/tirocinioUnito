@@ -1,0 +1,81 @@
+#Title composizione
+Title : asd-pd
+
+#Concetto Principale
+Head Concept Name : asd
+
+#Concetto Modificatore
+Modifier Concept Name : pd
+
+head, TraumaticMemories:      0.95
+head, Flashbacks:             0.93
+head, Nightmares:             0.90
+head, Depersonalization:      0.88
+head, Derealization:          0.85
+head, ReducedAwareness:       0.83
+head, Avoidance:              0.81
+head, Insomnia:               0.78
+head, Irritability:           0.76
+head, PoorConcentration:      0.73
+head, Startle:                0.71
+head, Numbing:                0.69
+head, Restlessness:           0.66
+head, Guilt:                  0.64
+head, Anxiety:                0.61
+head, DissociativeAmnesia:    0.59
+head, PersistentApprehension: 0.57
+
+modifier, Palpitations:       0.95
+modifier, HeartPalpitations:  0.93
+modifier, Sweating:           0.90
+modifier, Trembling:          0.88
+modifier, Breathlessness:     0.85
+modifier, ChestPain:          0.83
+modifier, Choking:            0.80
+modifier, Dizziness:          0.78
+modifier, Depersonalization:  0.75
+modifier, Fear:               0.73
+modifier, Apprehension:       0.70
+modifier, Avoidance:          0.68
+modifier, Insomnia:           0.65
+modifier, Anxiety:            0.63
+modifier, Concerns:           0.60
+modifier, AbdominalDistress:  0.58
+modifier, Nausea:             0.55
+
+T(modifier), Palpitations, 0.95
+T(modifier), HeartPalpitations, 0.93
+T(modifier), Sweating, 0.9
+T(modifier), Trembling, 0.88
+T(modifier), Breathlessness, 0.85
+T(modifier), ChestPain, 0.83
+T(modifier), Choking, 0.8
+T(modifier), Dizziness, 0.78
+T(modifier), Depersonalization, 0.75
+T(modifier), Fear, 0.73
+T(modifier), Apprehension, 0.7
+T(modifier), Avoidance, 0.68
+T(modifier), Insomnia, 0.65
+T(modifier), Anxiety, 0.63
+T(modifier), Concerns, 0.6
+T(modifier), AbdominalDistress, 0.58
+T(modifier), Nausea, 0.55
+
+T(head), TraumaticMemories, 0.95
+T(head), Flashbacks, 0.93
+T(head), Nightmares, 0.9
+T(head), Depersonalization, 0.88
+T(head), Derealization, 0.85
+T(head), ReducedAwareness, 0.83
+T(head), Avoidance, 0.81
+T(head), Insomnia, 0.78
+T(head), Irritability, 0.76
+T(head), PoorConcentration, 0.73
+T(head), Startle, 0.71
+T(head), Numbing, 0.69
+T(head), Restlessness, 0.66
+T(head), Guilt, 0.64
+T(head), Anxiety, 0.61
+T(head), DissociativeAmnesia, 0.59
+T(head), PersistentApprehension, 0.57
+

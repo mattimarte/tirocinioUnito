@@ -1,0 +1,45 @@
+#Title composizione
+Title : sp-waf
+
+#Concetto Principale
+Head Concept Name : sp
+
+#Concetto Modificatore
+Modifier Concept Name : waf
+
+head, Anxiety:            0.95
+head, Avoidance:          0.91
+head, Blushing:           0.87
+head, Sweating:           0.83
+head, Palpitations:       0.79
+head, MuscleTension:      0.75
+head, Confusion:          0.71
+head, AbdominalDistress:  0.67
+head, Diarrhea:           0.63
+head, Fear:               0.59
+
+modifier, AppetiteChanges:    0.95
+modifier, WeightChanges:      0.88
+modifier, Hypersomnia:        0.82
+modifier, Drowsiness:         0.75
+modifier, Anhedonia:          0.68
+modifier, Fatigue:            0.62
+
+T(modifier), AppetiteChanges, 0.95
+T(modifier), WeightChanges, 0.88
+T(modifier), Hypersomnia, 0.82
+T(modifier), Drowsiness, 0.75
+T(modifier), Anhedonia, 0.68
+T(modifier), Fatigue, 0.62
+
+T(head), Anxiety, 0.95
+T(head), Avoidance, 0.91
+T(head), Blushing, 0.87
+T(head), Sweating, 0.83
+T(head), Palpitations, 0.79
+T(head), MuscleTension, 0.75
+T(head), Confusion, 0.71
+T(head), AbdominalDistress, 0.67
+T(head), Diarrhea, 0.63
+T(head), Fear, 0.59
+

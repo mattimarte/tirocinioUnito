@@ -1,0 +1,45 @@
+#Title composizione
+Title : sp-siad
+
+#Concetto Principale
+Head Concept Name : sp
+
+#Concetto Modificatore
+Modifier Concept Name : siad
+
+head, Anxiety:            0.95
+head, Avoidance:          0.91
+head, Blushing:           0.87
+head, Sweating:           0.83
+head, Palpitations:       0.79
+head, MuscleTension:      0.75
+head, Confusion:          0.71
+head, AbdominalDistress:  0.67
+head, Diarrhea:           0.63
+head, Fear:               0.59
+
+modifier, Palpitations:   0.95
+modifier, Sweating:       0.88
+modifier, Trembling:      0.82
+modifier, Anxiety:        0.75
+modifier, Nausea:         0.68
+modifier, Dizziness:      0.62
+
+T(modifier), Palpitations, 0.95
+T(modifier), Sweating, 0.88
+T(modifier), Trembling, 0.82
+T(modifier), Anxiety, 0.75
+T(modifier), Nausea, 0.68
+T(modifier), Dizziness, 0.62
+
+T(head), Anxiety, 0.95
+T(head), Avoidance, 0.91
+T(head), Blushing, 0.87
+T(head), Sweating, 0.83
+T(head), Palpitations, 0.79
+T(head), MuscleTension, 0.75
+T(head), Confusion, 0.71
+T(head), AbdominalDistress, 0.67
+T(head), Diarrhea, 0.63
+T(head), Fear, 0.59
+

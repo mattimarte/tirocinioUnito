@@ -1,0 +1,45 @@
+#Title composizione
+Title : wmef-pdd
+
+#Concetto Principale
+Head Concept Name : wmef
+
+#Concetto Modificatore
+Modifier Concept Name : pdd
+
+head, Anhedonia:              0.95
+head, Insomnia:               0.90
+head, PsychomotorRetardation: 0.85
+head, Agitation:              0.80
+head, AppetiteChanges:        0.75
+head, WeightChanges:          0.70
+head, Guilt:                  0.65
+head, LossOfInterest:         0.60
+
+modifier, AppetiteChanges:    0.95
+modifier, Fatigue:            0.90
+modifier, Hypersomnia:        0.85
+modifier, Insomnia:           0.80
+modifier, LackOfSelfEsteem:   0.75
+modifier, LowEnergy:          0.70
+modifier, PoorConcentration:  0.65
+modifier, SleepDifficulties:  0.60
+
+T(modifier), AppetiteChanges, 0.95
+T(modifier), Fatigue, 0.9
+T(modifier), Hypersomnia, 0.85
+T(modifier), Insomnia, 0.8
+T(modifier), LackOfSelfEsteem, 0.75
+T(modifier), LowEnergy, 0.7
+T(modifier), PoorConcentration, 0.65
+T(modifier), SleepDifficulties, 0.6
+
+T(head), Anhedonia, 0.95
+T(head), Insomnia, 0.9
+T(head), PsychomotorRetardation, 0.85
+T(head), Agitation, 0.8
+T(head), AppetiteChanges, 0.75
+T(head), WeightChanges, 0.7
+T(head), Guilt, 0.65
+T(head), LossOfInterest, 0.6
+

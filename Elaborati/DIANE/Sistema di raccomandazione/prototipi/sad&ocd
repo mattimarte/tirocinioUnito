@@ -1,0 +1,37 @@
+#Title composizione
+Title : sad-ocd
+
+#Concetto Principale
+Head Concept Name : sad
+
+#Concetto Modificatore
+Modifier Concept Name : ocd
+
+head, Anxiety:                0.95
+head, Fear:                   0.89
+head, PersistentApprehension: 0.84
+head, Palpitations:           0.78
+head, Sweating:               0.72
+head, AbdominalDistress:      0.67
+head, Diarrhea:               0.61
+
+modifier, IntrusiveThoughts:              0.95
+modifier, RepetitiveActions:              0.87
+modifier, ContaminationConcernsWashing:   0.79
+modifier, Anxiety:                        0.71
+modifier, Concerns:                       0.63
+
+T(modifier), IntrusiveThoughts, 0.95
+T(modifier), RepetitiveActions, 0.87
+T(modifier), ContaminationConcernsWashing, 0.79
+T(modifier), Anxiety, 0.71
+T(modifier), Concerns, 0.63
+
+T(head), Anxiety, 0.95
+T(head), Fear, 0.89
+T(head), PersistentApprehension, 0.84
+T(head), Palpitations, 0.78
+T(head), Sweating, 0.72
+T(head), AbdominalDistress, 0.67
+T(head), Diarrhea, 0.61
+

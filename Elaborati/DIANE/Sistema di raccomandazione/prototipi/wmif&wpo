@@ -1,0 +1,41 @@
+#Title composizione
+Title : wmif-wpo
+
+#Concetto Principale
+Head Concept Name : wmif
+
+#Concetto Modificatore
+Modifier Concept Name : wpo
+
+head, Sadness:                0.95
+head, LossOfInterest:         0.91
+head, Fatigue:                0.86
+head, PsychomotorRetardation: 0.82
+head, Guilt:                  0.77
+head, SuicidalThoughts:       0.73
+head, Irritability:           0.69
+head, Agitation:              0.64
+head, Insomnia:               0.60
+
+modifier, Anxiety:            0.95
+modifier, SleepDifficulties:  0.87
+modifier, Fatigue:            0.79
+modifier, Guilt:              0.71
+modifier, AppetiteChanges:    0.63
+
+T(modifier), Anxiety, 0.95
+T(modifier), SleepDifficulties, 0.87
+T(modifier), Fatigue, 0.79
+T(modifier), Guilt, 0.71
+T(modifier), AppetiteChanges, 0.63
+
+T(head), Sadness, 0.95
+T(head), LossOfInterest, 0.91
+T(head), Fatigue, 0.86
+T(head), PsychomotorRetardation, 0.82
+T(head), Guilt, 0.77
+T(head), SuicidalThoughts, 0.73
+T(head), Irritability, 0.69
+T(head), Agitation, 0.64
+T(head), Insomnia, 0.6
+

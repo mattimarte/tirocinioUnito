@@ -1,0 +1,35 @@
+#Title composizione
+Title : waf-wpo
+
+#Concetto Principale
+Head Concept Name : waf
+
+#Concetto Modificatore
+Modifier Concept Name : wpo
+
+head, AppetiteChanges:    0.95
+head, WeightChanges:      0.88
+head, Hypersomnia:        0.82
+head, Drowsiness:         0.75
+head, Anhedonia:          0.68
+head, Fatigue:            0.62
+
+modifier, Anxiety:            0.95
+modifier, SleepDifficulties:  0.87
+modifier, Fatigue:            0.79
+modifier, Guilt:              0.71
+modifier, AppetiteChanges:    0.63
+
+T(modifier), Anxiety, 0.95
+T(modifier), SleepDifficulties, 0.87
+T(modifier), Fatigue, 0.79
+T(modifier), Guilt, 0.71
+T(modifier), AppetiteChanges, 0.63
+
+T(head), AppetiteChanges, 0.95
+T(head), WeightChanges, 0.88
+T(head), Hypersomnia, 0.82
+T(head), Drowsiness, 0.75
+T(head), Anhedonia, 0.68
+T(head), Fatigue, 0.62
+

@@ -1,0 +1,77 @@
+#Title composizione
+Title : pd-pattack
+
+#Concetto Principale
+Head Concept Name : pd
+
+#Concetto Modificatore
+Modifier Concept Name : pattack
+
+head, Palpitations:       0.95
+head, HeartPalpitations:  0.93
+head, Sweating:           0.90
+head, Trembling:          0.88
+head, Breathlessness:     0.85
+head, ChestPain:          0.83
+head, Choking:            0.80
+head, Dizziness:          0.78
+head, Depersonalization:  0.75
+head, Fear:               0.73
+head, Apprehension:       0.70
+head, Avoidance:          0.68
+head, Insomnia:           0.65
+head, Anxiety:            0.63
+head, Concerns:           0.60
+head, AbdominalDistress:  0.58
+head, Nausea:             0.55
+
+modifier, Palpitations:       0.95
+modifier, HeartPalpitations:  0.92
+modifier, Sweating:           0.90
+modifier, Trembling:          0.87
+modifier, Breathlessness:     0.84
+modifier, ChestPain:          0.82
+modifier, Nausea:             0.79
+modifier, AbdominalDistress:  0.76
+modifier, Dizziness:          0.73
+modifier, Derealization:      0.71
+modifier, Depersonalization:  0.68
+modifier, Fear:               0.65
+modifier, Apprehension:       0.63
+modifier, Paresthesias:       0.60
+modifier, Unease:             0.57
+
+T(modifier), Palpitations, 0.95
+T(modifier), HeartPalpitations, 0.92
+T(modifier), Sweating, 0.9
+T(modifier), Trembling, 0.87
+T(modifier), Breathlessness, 0.84
+T(modifier), ChestPain, 0.82
+T(modifier), Nausea, 0.79
+T(modifier), AbdominalDistress, 0.76
+T(modifier), Dizziness, 0.73
+T(modifier), Derealization, 0.71
+T(modifier), Depersonalization, 0.68
+T(modifier), Fear, 0.65
+T(modifier), Apprehension, 0.63
+T(modifier), Paresthesias, 0.6
+T(modifier), Unease, 0.57
+
+T(head), Palpitations, 0.95
+T(head), HeartPalpitations, 0.93
+T(head), Sweating, 0.9
+T(head), Trembling, 0.88
+T(head), Breathlessness, 0.85
+T(head), ChestPain, 0.83
+T(head), Choking, 0.8
+T(head), Dizziness, 0.78
+T(head), Depersonalization, 0.75
+T(head), Fear, 0.73
+T(head), Apprehension, 0.7
+T(head), Avoidance, 0.68
+T(head), Insomnia, 0.65
+T(head), Anxiety, 0.63
+T(head), Concerns, 0.6
+T(head), AbdominalDistress, 0.58
+T(head), Nausea, 0.55
+

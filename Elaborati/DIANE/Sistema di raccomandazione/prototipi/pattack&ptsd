@@ -1,0 +1,63 @@
+#Title composizione
+Title : pattack-ptsd
+
+#Concetto Principale
+Head Concept Name : pattack
+
+#Concetto Modificatore
+Modifier Concept Name : ptsd
+
+head, Palpitations:       0.95
+head, HeartPalpitations:  0.92
+head, Sweating:           0.90
+head, Trembling:          0.87
+head, Breathlessness:     0.84
+head, ChestPain:          0.82
+head, Nausea:             0.79
+head, AbdominalDistress:  0.76
+head, Dizziness:          0.73
+head, Derealization:      0.71
+head, Depersonalization:  0.68
+head, Fear:               0.65
+head, Apprehension:       0.63
+head, Paresthesias:       0.60
+head, Unease:             0.57
+
+modifier, TraumaticMemories:          0.95
+modifier, Flashbacks:                 0.91
+modifier, Nightmares:                 0.87
+modifier, Avoidance:                  0.83
+modifier, Numbing:                    0.79
+modifier, IntenseStartleExperience:   0.75
+modifier, Insomnia:                   0.71
+modifier, Irritability:               0.67
+modifier, PoorConcentration:          0.63
+modifier, Anxiety:                    0.59
+
+T(modifier), TraumaticMemories, 0.95
+T(modifier), Flashbacks, 0.91
+T(modifier), Nightmares, 0.87
+T(modifier), Avoidance, 0.83
+T(modifier), Numbing, 0.79
+T(modifier), IntenseStartleExperience, 0.75
+T(modifier), Insomnia, 0.71
+T(modifier), Irritability, 0.67
+T(modifier), PoorConcentration, 0.63
+T(modifier), Anxiety, 0.59
+
+T(head), Palpitations, 0.95
+T(head), HeartPalpitations, 0.92
+T(head), Sweating, 0.9
+T(head), Trembling, 0.87
+T(head), Breathlessness, 0.84
+T(head), ChestPain, 0.82
+T(head), Nausea, 0.79
+T(head), AbdominalDistress, 0.76
+T(head), Dizziness, 0.73
+T(head), Derealization, 0.71
+T(head), Depersonalization, 0.68
+T(head), Fear, 0.65
+T(head), Apprehension, 0.63
+T(head), Paresthesias, 0.6
+T(head), Unease, 0.57
+

@@ -1,0 +1,57 @@
+#Title composizione
+Title : pa-wmif
+
+#Concetto Principale
+Head Concept Name : pa
+
+#Concetto Modificatore
+Modifier Concept Name : wmif
+
+head, Anxiety:                0.95
+head, Dysphoria:              0.92
+head, Apprehension:           0.89
+head, Unease:                 0.86
+head, PersistentApprehension: 0.83
+head, MuscleTension:          0.80
+head, Restlessness:           0.77
+head, Ediginess:              0.74
+head, PoorConcentration:      0.71
+head, Insomnia:               0.68
+head, Irritability:           0.65
+head, Headaches:              0.62
+head, Palpitations:           0.59
+
+modifier, Sadness:                0.95
+modifier, LossOfInterest:         0.91
+modifier, Fatigue:                0.86
+modifier, PsychomotorRetardation: 0.82
+modifier, Guilt:                  0.77
+modifier, SuicidalThoughts:       0.73
+modifier, Irritability:           0.69
+modifier, Agitation:              0.64
+modifier, Insomnia:               0.60
+
+T(modifier), Sadness, 0.95
+T(modifier), LossOfInterest, 0.91
+T(modifier), Fatigue, 0.86
+T(modifier), PsychomotorRetardation, 0.82
+T(modifier), Guilt, 0.77
+T(modifier), SuicidalThoughts, 0.73
+T(modifier), Irritability, 0.69
+T(modifier), Agitation, 0.64
+T(modifier), Insomnia, 0.6
+
+T(head), Anxiety, 0.95
+T(head), Dysphoria, 0.92
+T(head), Apprehension, 0.89
+T(head), Unease, 0.86
+T(head), PersistentApprehension, 0.83
+T(head), MuscleTension, 0.8
+T(head), Restlessness, 0.77
+T(head), Ediginess, 0.74
+T(head), PoorConcentration, 0.71
+T(head), Insomnia, 0.68
+T(head), Irritability, 0.65
+T(head), Headaches, 0.62
+T(head), Palpitations, 0.59
+

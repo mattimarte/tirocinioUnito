@@ -1,0 +1,43 @@
+#Title composizione
+Title : ptsd-ocd
+
+#Concetto Principale
+Head Concept Name : ptsd
+
+#Concetto Modificatore
+Modifier Concept Name : ocd
+
+head, TraumaticMemories:          0.95
+head, Flashbacks:                 0.91
+head, Nightmares:                 0.87
+head, Avoidance:                  0.83
+head, Numbing:                    0.79
+head, IntenseStartleExperience:   0.75
+head, Insomnia:                   0.71
+head, Irritability:               0.67
+head, PoorConcentration:          0.63
+head, Anxiety:                    0.59
+
+modifier, IntrusiveThoughts:              0.95
+modifier, RepetitiveActions:              0.87
+modifier, ContaminationConcernsWashing:   0.79
+modifier, Anxiety:                        0.71
+modifier, Concerns:                       0.63
+
+T(modifier), IntrusiveThoughts, 0.95
+T(modifier), RepetitiveActions, 0.87
+T(modifier), ContaminationConcernsWashing, 0.79
+T(modifier), Anxiety, 0.71
+T(modifier), Concerns, 0.63
+
+T(head), TraumaticMemories, 0.95
+T(head), Flashbacks, 0.91
+T(head), Nightmares, 0.87
+T(head), Avoidance, 0.83
+T(head), Numbing, 0.79
+T(head), IntenseStartleExperience, 0.75
+T(head), Insomnia, 0.71
+T(head), Irritability, 0.67
+T(head), PoorConcentration, 0.63
+T(head), Anxiety, 0.59
+

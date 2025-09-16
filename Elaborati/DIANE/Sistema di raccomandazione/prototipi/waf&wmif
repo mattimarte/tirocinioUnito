@@ -1,0 +1,43 @@
+#Title composizione
+Title : waf-wmif
+
+#Concetto Principale
+Head Concept Name : waf
+
+#Concetto Modificatore
+Modifier Concept Name : wmif
+
+head, AppetiteChanges:    0.95
+head, WeightChanges:      0.88
+head, Hypersomnia:        0.82
+head, Drowsiness:         0.75
+head, Anhedonia:          0.68
+head, Fatigue:            0.62
+
+modifier, Sadness:                0.95
+modifier, LossOfInterest:         0.91
+modifier, Fatigue:                0.86
+modifier, PsychomotorRetardation: 0.82
+modifier, Guilt:                  0.77
+modifier, SuicidalThoughts:       0.73
+modifier, Irritability:           0.69
+modifier, Agitation:              0.64
+modifier, Insomnia:               0.60
+
+T(modifier), Sadness, 0.95
+T(modifier), LossOfInterest, 0.91
+T(modifier), Fatigue, 0.86
+T(modifier), PsychomotorRetardation, 0.82
+T(modifier), Guilt, 0.77
+T(modifier), SuicidalThoughts, 0.73
+T(modifier), Irritability, 0.69
+T(modifier), Agitation, 0.64
+T(modifier), Insomnia, 0.6
+
+T(head), AppetiteChanges, 0.95
+T(head), WeightChanges, 0.88
+T(head), Hypersomnia, 0.82
+T(head), Drowsiness, 0.75
+T(head), Anhedonia, 0.68
+T(head), Fatigue, 0.62
+

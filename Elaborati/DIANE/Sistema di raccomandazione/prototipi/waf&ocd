@@ -1,0 +1,35 @@
+#Title composizione
+Title : waf-ocd
+
+#Concetto Principale
+Head Concept Name : waf
+
+#Concetto Modificatore
+Modifier Concept Name : ocd
+
+head, AppetiteChanges:    0.95
+head, WeightChanges:      0.88
+head, Hypersomnia:        0.82
+head, Drowsiness:         0.75
+head, Anhedonia:          0.68
+head, Fatigue:            0.62
+
+modifier, IntrusiveThoughts:              0.95
+modifier, RepetitiveActions:              0.87
+modifier, ContaminationConcernsWashing:   0.79
+modifier, Anxiety:                        0.71
+modifier, Concerns:                       0.63
+
+T(modifier), IntrusiveThoughts, 0.95
+T(modifier), RepetitiveActions, 0.87
+T(modifier), ContaminationConcernsWashing, 0.79
+T(modifier), Anxiety, 0.71
+T(modifier), Concerns, 0.63
+
+T(head), AppetiteChanges, 0.95
+T(head), WeightChanges, 0.88
+T(head), Hypersomnia, 0.82
+T(head), Drowsiness, 0.75
+T(head), Anhedonia, 0.68
+T(head), Fatigue, 0.62
+

@@ -1,0 +1,47 @@
+#Title composizione
+Title : wsp-sp
+
+#Concetto Principale
+Head Concept Name : wsp
+
+#Concetto Modificatore
+Modifier Concept Name : sp
+
+head, Hypersomnia:        0.95
+head, AppetiteChanges:    0.89
+head, WeightChanges:      0.84
+head, Fatigue:            0.78
+head, Insomnia:           0.72
+head, Pessimism:          0.67
+head, PoorConcentration:  0.61
+
+modifier, Anxiety:            0.95
+modifier, Avoidance:          0.91
+modifier, Blushing:           0.87
+modifier, Sweating:           0.83
+modifier, Palpitations:       0.79
+modifier, MuscleTension:      0.75
+modifier, Confusion:          0.71
+modifier, AbdominalDistress:  0.67
+modifier, Diarrhea:           0.63
+modifier, Fear:               0.59
+
+T(modifier), Anxiety, 0.95
+T(modifier), Avoidance, 0.91
+T(modifier), Blushing, 0.87
+T(modifier), Sweating, 0.83
+T(modifier), Palpitations, 0.79
+T(modifier), MuscleTension, 0.75
+T(modifier), Confusion, 0.71
+T(modifier), AbdominalDistress, 0.67
+T(modifier), Diarrhea, 0.63
+T(modifier), Fear, 0.59
+
+T(head), Hypersomnia, 0.95
+T(head), AppetiteChanges, 0.89
+T(head), WeightChanges, 0.84
+T(head), Fatigue, 0.78
+T(head), Insomnia, 0.72
+T(head), Pessimism, 0.67
+T(head), PoorConcentration, 0.61
+

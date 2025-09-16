@@ -1,0 +1,59 @@
+#Title composizione
+Title : siad-pd
+
+#Concetto Principale
+Head Concept Name : siad
+
+#Concetto Modificatore
+Modifier Concept Name : pd
+
+head, Palpitations:   0.95
+head, Sweating:       0.88
+head, Trembling:      0.82
+head, Anxiety:        0.75
+head, Nausea:         0.68
+head, Dizziness:      0.62
+
+modifier, Palpitations:       0.95
+modifier, HeartPalpitations:  0.93
+modifier, Sweating:           0.90
+modifier, Trembling:          0.88
+modifier, Breathlessness:     0.85
+modifier, ChestPain:          0.83
+modifier, Choking:            0.80
+modifier, Dizziness:          0.78
+modifier, Depersonalization:  0.75
+modifier, Fear:               0.73
+modifier, Apprehension:       0.70
+modifier, Avoidance:          0.68
+modifier, Insomnia:           0.65
+modifier, Anxiety:            0.63
+modifier, Concerns:           0.60
+modifier, AbdominalDistress:  0.58
+modifier, Nausea:             0.55
+
+T(modifier), Palpitations, 0.95
+T(modifier), HeartPalpitations, 0.93
+T(modifier), Sweating, 0.9
+T(modifier), Trembling, 0.88
+T(modifier), Breathlessness, 0.85
+T(modifier), ChestPain, 0.83
+T(modifier), Choking, 0.8
+T(modifier), Dizziness, 0.78
+T(modifier), Depersonalization, 0.75
+T(modifier), Fear, 0.73
+T(modifier), Apprehension, 0.7
+T(modifier), Avoidance, 0.68
+T(modifier), Insomnia, 0.65
+T(modifier), Anxiety, 0.63
+T(modifier), Concerns, 0.6
+T(modifier), AbdominalDistress, 0.58
+T(modifier), Nausea, 0.55
+
+T(head), Palpitations, 0.95
+T(head), Sweating, 0.88
+T(head), Trembling, 0.82
+T(head), Anxiety, 0.75
+T(head), Nausea, 0.68
+T(head), Dizziness, 0.62
+

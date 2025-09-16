@@ -1,0 +1,61 @@
+#Title composizione
+Title : sad-asd
+
+#Concetto Principale
+Head Concept Name : sad
+
+#Concetto Modificatore
+Modifier Concept Name : asd
+
+head, Anxiety:                0.95
+head, Fear:                   0.89
+head, PersistentApprehension: 0.84
+head, Palpitations:           0.78
+head, Sweating:               0.72
+head, AbdominalDistress:      0.67
+head, Diarrhea:               0.61
+
+modifier, TraumaticMemories:      0.95
+modifier, Flashbacks:             0.93
+modifier, Nightmares:             0.90
+modifier, Depersonalization:      0.88
+modifier, Derealization:          0.85
+modifier, ReducedAwareness:       0.83
+modifier, Avoidance:              0.81
+modifier, Insomnia:               0.78
+modifier, Irritability:           0.76
+modifier, PoorConcentration:      0.73
+modifier, Startle:                0.71
+modifier, Numbing:                0.69
+modifier, Restlessness:           0.66
+modifier, Guilt:                  0.64
+modifier, Anxiety:                0.61
+modifier, DissociativeAmnesia:    0.59
+modifier, PersistentApprehension: 0.57
+
+T(modifier), TraumaticMemories, 0.95
+T(modifier), Flashbacks, 0.93
+T(modifier), Nightmares, 0.9
+T(modifier), Depersonalization, 0.88
+T(modifier), Derealization, 0.85
+T(modifier), ReducedAwareness, 0.83
+T(modifier), Avoidance, 0.81
+T(modifier), Insomnia, 0.78
+T(modifier), Irritability, 0.76
+T(modifier), PoorConcentration, 0.73
+T(modifier), Startle, 0.71
+T(modifier), Numbing, 0.69
+T(modifier), Restlessness, 0.66
+T(modifier), Guilt, 0.64
+T(modifier), Anxiety, 0.61
+T(modifier), DissociativeAmnesia, 0.59
+T(modifier), PersistentApprehension, 0.57
+
+T(head), Anxiety, 0.95
+T(head), Fear, 0.89
+T(head), PersistentApprehension, 0.84
+T(head), Palpitations, 0.78
+T(head), Sweating, 0.72
+T(head), AbdominalDistress, 0.67
+T(head), Diarrhea, 0.61
+

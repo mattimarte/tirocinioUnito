@@ -1,0 +1,39 @@
+#Title composizione
+Title : pdd-ocd
+
+#Concetto Principale
+Head Concept Name : pdd
+
+#Concetto Modificatore
+Modifier Concept Name : ocd
+
+head, AppetiteChanges:    0.95
+head, Fatigue:            0.90
+head, Hypersomnia:        0.85
+head, Insomnia:           0.80
+head, LackOfSelfEsteem:   0.75
+head, LowEnergy:          0.70
+head, PoorConcentration:  0.65
+head, SleepDifficulties:  0.60
+
+modifier, IntrusiveThoughts:              0.95
+modifier, RepetitiveActions:              0.87
+modifier, ContaminationConcernsWashing:   0.79
+modifier, Anxiety:                        0.71
+modifier, Concerns:                       0.63
+
+T(modifier), IntrusiveThoughts, 0.95
+T(modifier), RepetitiveActions, 0.87
+T(modifier), ContaminationConcernsWashing, 0.79
+T(modifier), Anxiety, 0.71
+T(modifier), Concerns, 0.63
+
+T(head), AppetiteChanges, 0.95
+T(head), Fatigue, 0.9
+T(head), Hypersomnia, 0.85
+T(head), Insomnia, 0.8
+T(head), LackOfSelfEsteem, 0.75
+T(head), LowEnergy, 0.7
+T(head), PoorConcentration, 0.65
+T(head), SleepDifficulties, 0.6
+

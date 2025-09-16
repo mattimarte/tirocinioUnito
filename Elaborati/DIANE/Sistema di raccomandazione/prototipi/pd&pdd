@@ -1,0 +1,63 @@
+#Title composizione
+Title : pd-pdd
+
+#Concetto Principale
+Head Concept Name : pd
+
+#Concetto Modificatore
+Modifier Concept Name : pdd
+
+head, Palpitations:       0.95
+head, HeartPalpitations:  0.93
+head, Sweating:           0.90
+head, Trembling:          0.88
+head, Breathlessness:     0.85
+head, ChestPain:          0.83
+head, Choking:            0.80
+head, Dizziness:          0.78
+head, Depersonalization:  0.75
+head, Fear:               0.73
+head, Apprehension:       0.70
+head, Avoidance:          0.68
+head, Insomnia:           0.65
+head, Anxiety:            0.63
+head, Concerns:           0.60
+head, AbdominalDistress:  0.58
+head, Nausea:             0.55
+
+modifier, AppetiteChanges:    0.95
+modifier, Fatigue:            0.90
+modifier, Hypersomnia:        0.85
+modifier, Insomnia:           0.80
+modifier, LackOfSelfEsteem:   0.75
+modifier, LowEnergy:          0.70
+modifier, PoorConcentration:  0.65
+modifier, SleepDifficulties:  0.60
+
+T(modifier), AppetiteChanges, 0.95
+T(modifier), Fatigue, 0.9
+T(modifier), Hypersomnia, 0.85
+T(modifier), Insomnia, 0.8
+T(modifier), LackOfSelfEsteem, 0.75
+T(modifier), LowEnergy, 0.7
+T(modifier), PoorConcentration, 0.65
+T(modifier), SleepDifficulties, 0.6
+
+T(head), Palpitations, 0.95
+T(head), HeartPalpitations, 0.93
+T(head), Sweating, 0.9
+T(head), Trembling, 0.88
+T(head), Breathlessness, 0.85
+T(head), ChestPain, 0.83
+T(head), Choking, 0.8
+T(head), Dizziness, 0.78
+T(head), Depersonalization, 0.75
+T(head), Fear, 0.73
+T(head), Apprehension, 0.7
+T(head), Avoidance, 0.68
+T(head), Insomnia, 0.65
+T(head), Anxiety, 0.63
+T(head), Concerns, 0.6
+T(head), AbdominalDistress, 0.58
+T(head), Nausea, 0.55
+

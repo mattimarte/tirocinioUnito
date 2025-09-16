@@ -1,0 +1,39 @@
+#Title composizione
+Title : sad-waf
+
+#Concetto Principale
+Head Concept Name : sad
+
+#Concetto Modificatore
+Modifier Concept Name : waf
+
+head, Anxiety:                0.95
+head, Fear:                   0.89
+head, PersistentApprehension: 0.84
+head, Palpitations:           0.78
+head, Sweating:               0.72
+head, AbdominalDistress:      0.67
+head, Diarrhea:               0.61
+
+modifier, AppetiteChanges:    0.95
+modifier, WeightChanges:      0.88
+modifier, Hypersomnia:        0.82
+modifier, Drowsiness:         0.75
+modifier, Anhedonia:          0.68
+modifier, Fatigue:            0.62
+
+T(modifier), AppetiteChanges, 0.95
+T(modifier), WeightChanges, 0.88
+T(modifier), Hypersomnia, 0.82
+T(modifier), Drowsiness, 0.75
+T(modifier), Anhedonia, 0.68
+T(modifier), Fatigue, 0.62
+
+T(head), Anxiety, 0.95
+T(head), Fear, 0.89
+T(head), PersistentApprehension, 0.84
+T(head), Palpitations, 0.78
+T(head), Sweating, 0.72
+T(head), AbdominalDistress, 0.67
+T(head), Diarrhea, 0.61
+

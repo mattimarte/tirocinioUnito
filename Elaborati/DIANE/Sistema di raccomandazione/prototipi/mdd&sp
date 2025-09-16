@@ -1,0 +1,75 @@
+#Title composizione
+Title : mdd-sp
+
+#Concetto Principale
+Head Concept Name : mdd
+
+#Concetto Modificatore
+Modifier Concept Name : sp
+
+head, Sadness:                    0.95
+head, LossOfInterest:             0.93
+head, Anxiety:                    0.91
+head, Brooding:                   0.89
+head, NegativeThinking:           0.87
+head, AppetiteChanges:            0.86
+head, Insomnia:                   0.84
+head, Fatigue:                    0.82
+head, PoorConcentration:          0.80
+head, PsychomotorRetardation:     0.78
+head, Guilt:                      0.76
+head, SuicidalThoughts:           0.74
+head, SuicidalBehavior:           0.72
+head, Agitation:                  0.70
+head, Constipation:               0.68
+head, Crying:                     0.67
+head, DisruptionOfMenstrualCycle: 0.65
+head, LackOfSelfEsteem:           0.63
+head, LossOfSexDrive:             0.61
+head, NeglectAppearence:          0.59
+head, Pessimism:                  0.57
+
+modifier, Anxiety:            0.95
+modifier, Avoidance:          0.91
+modifier, Blushing:           0.87
+modifier, Sweating:           0.83
+modifier, Palpitations:       0.79
+modifier, MuscleTension:      0.75
+modifier, Confusion:          0.71
+modifier, AbdominalDistress:  0.67
+modifier, Diarrhea:           0.63
+modifier, Fear:               0.59
+
+T(modifier), Anxiety, 0.95
+T(modifier), Avoidance, 0.91
+T(modifier), Blushing, 0.87
+T(modifier), Sweating, 0.83
+T(modifier), Palpitations, 0.79
+T(modifier), MuscleTension, 0.75
+T(modifier), Confusion, 0.71
+T(modifier), AbdominalDistress, 0.67
+T(modifier), Diarrhea, 0.63
+T(modifier), Fear, 0.59
+
+T(head), Sadness, 0.95
+T(head), LossOfInterest, 0.93
+T(head), Anxiety, 0.91
+T(head), Brooding, 0.89
+T(head), NegativeThinking, 0.87
+T(head), AppetiteChanges, 0.86
+T(head), Insomnia, 0.84
+T(head), Fatigue, 0.82
+T(head), PoorConcentration, 0.8
+T(head), PsychomotorRetardation, 0.78
+T(head), Guilt, 0.76
+T(head), SuicidalThoughts, 0.74
+T(head), SuicidalBehavior, 0.72
+T(head), Agitation, 0.7
+T(head), Constipation, 0.68
+T(head), Crying, 0.67
+T(head), DisruptionOfMenstrualCycle, 0.65
+T(head), LackOfSelfEsteem, 0.63
+T(head), LossOfSexDrive, 0.61
+T(head), NeglectAppearence, 0.59
+T(head), Pessimism, 0.57
+

@@ -1,0 +1,41 @@
+#Title composizione
+Title : siad-wmef
+
+#Concetto Principale
+Head Concept Name : siad
+
+#Concetto Modificatore
+Modifier Concept Name : wmef
+
+head, Palpitations:   0.95
+head, Sweating:       0.88
+head, Trembling:      0.82
+head, Anxiety:        0.75
+head, Nausea:         0.68
+head, Dizziness:      0.62
+
+modifier, Anhedonia:              0.95
+modifier, Insomnia:               0.90
+modifier, PsychomotorRetardation: 0.85
+modifier, Agitation:              0.80
+modifier, AppetiteChanges:        0.75
+modifier, WeightChanges:          0.70
+modifier, Guilt:                  0.65
+modifier, LossOfInterest:         0.60
+
+T(modifier), Anhedonia, 0.95
+T(modifier), Insomnia, 0.9
+T(modifier), PsychomotorRetardation, 0.85
+T(modifier), Agitation, 0.8
+T(modifier), AppetiteChanges, 0.75
+T(modifier), WeightChanges, 0.7
+T(modifier), Guilt, 0.65
+T(modifier), LossOfInterest, 0.6
+
+T(head), Palpitations, 0.95
+T(head), Sweating, 0.88
+T(head), Trembling, 0.82
+T(head), Anxiety, 0.75
+T(head), Nausea, 0.68
+T(head), Dizziness, 0.62
+

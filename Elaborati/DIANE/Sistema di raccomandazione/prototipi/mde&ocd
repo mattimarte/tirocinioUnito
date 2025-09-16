@@ -1,0 +1,51 @@
+#Title composizione
+Title : mde-ocd
+
+#Concetto Principale
+Head Concept Name : mde
+
+#Concetto Modificatore
+Modifier Concept Name : ocd
+
+head, Sadness:                0.95
+head, LossOfInterest:         0.92
+head, Anhedonia:              0.89
+head, Insomnia:               0.86
+head, AppetiteChanges:        0.83
+head, WeightChanges:          0.81
+head, Fatigue:                0.78
+head, PoorConcentration:      0.75
+head, Guilt:                  0.72
+head, LackOfSelfEsteem:       0.69
+head, PsychomotorRetardation: 0.66
+head, SuicidalThoughts:       0.63
+head, Agitation:              0.60
+head, SleepDifficulties:      0.57
+
+modifier, IntrusiveThoughts:              0.95
+modifier, RepetitiveActions:              0.87
+modifier, ContaminationConcernsWashing:   0.79
+modifier, Anxiety:                        0.71
+modifier, Concerns:                       0.63
+
+T(modifier), IntrusiveThoughts, 0.95
+T(modifier), RepetitiveActions, 0.87
+T(modifier), ContaminationConcernsWashing, 0.79
+T(modifier), Anxiety, 0.71
+T(modifier), Concerns, 0.63
+
+T(head), Sadness, 0.95
+T(head), LossOfInterest, 0.92
+T(head), Anhedonia, 0.89
+T(head), Insomnia, 0.86
+T(head), AppetiteChanges, 0.83
+T(head), WeightChanges, 0.81
+T(head), Fatigue, 0.78
+T(head), PoorConcentration, 0.75
+T(head), Guilt, 0.72
+T(head), LackOfSelfEsteem, 0.69
+T(head), PsychomotorRetardation, 0.66
+T(head), SuicidalThoughts, 0.63
+T(head), Agitation, 0.6
+T(head), SleepDifficulties, 0.57
+

@@ -1,0 +1,45 @@
+#Title composizione
+Title : wmif-wsp
+
+#Concetto Principale
+Head Concept Name : wmif
+
+#Concetto Modificatore
+Modifier Concept Name : wsp
+
+head, Sadness:                0.95
+head, LossOfInterest:         0.91
+head, Fatigue:                0.86
+head, PsychomotorRetardation: 0.82
+head, Guilt:                  0.77
+head, SuicidalThoughts:       0.73
+head, Irritability:           0.69
+head, Agitation:              0.64
+head, Insomnia:               0.60
+
+modifier, Hypersomnia:        0.95
+modifier, AppetiteChanges:    0.89
+modifier, WeightChanges:      0.84
+modifier, Fatigue:            0.78
+modifier, Insomnia:           0.72
+modifier, Pessimism:          0.67
+modifier, PoorConcentration:  0.61
+
+T(modifier), Hypersomnia, 0.95
+T(modifier), AppetiteChanges, 0.89
+T(modifier), WeightChanges, 0.84
+T(modifier), Fatigue, 0.78
+T(modifier), Insomnia, 0.72
+T(modifier), Pessimism, 0.67
+T(modifier), PoorConcentration, 0.61
+
+T(head), Sadness, 0.95
+T(head), LossOfInterest, 0.91
+T(head), Fatigue, 0.86
+T(head), PsychomotorRetardation, 0.82
+T(head), Guilt, 0.77
+T(head), SuicidalThoughts, 0.73
+T(head), Irritability, 0.69
+T(head), Agitation, 0.64
+T(head), Insomnia, 0.6
+

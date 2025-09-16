@@ -1,0 +1,47 @@
+#Title composizione
+Title : wmif-wmef
+
+#Concetto Principale
+Head Concept Name : wmif
+
+#Concetto Modificatore
+Modifier Concept Name : wmef
+
+head, Sadness:                0.95
+head, LossOfInterest:         0.91
+head, Fatigue:                0.86
+head, PsychomotorRetardation: 0.82
+head, Guilt:                  0.77
+head, SuicidalThoughts:       0.73
+head, Irritability:           0.69
+head, Agitation:              0.64
+head, Insomnia:               0.60
+
+modifier, Anhedonia:              0.95
+modifier, Insomnia:               0.90
+modifier, PsychomotorRetardation: 0.85
+modifier, Agitation:              0.80
+modifier, AppetiteChanges:        0.75
+modifier, WeightChanges:          0.70
+modifier, Guilt:                  0.65
+modifier, LossOfInterest:         0.60
+
+T(modifier), Anhedonia, 0.95
+T(modifier), Insomnia, 0.9
+T(modifier), PsychomotorRetardation, 0.85
+T(modifier), Agitation, 0.8
+T(modifier), AppetiteChanges, 0.75
+T(modifier), WeightChanges, 0.7
+T(modifier), Guilt, 0.65
+T(modifier), LossOfInterest, 0.6
+
+T(head), Sadness, 0.95
+T(head), LossOfInterest, 0.91
+T(head), Fatigue, 0.86
+T(head), PsychomotorRetardation, 0.82
+T(head), Guilt, 0.77
+T(head), SuicidalThoughts, 0.73
+T(head), Irritability, 0.69
+T(head), Agitation, 0.64
+T(head), Insomnia, 0.6
+

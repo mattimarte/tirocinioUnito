@@ -1,0 +1,33 @@
+#Title composizione
+Title : ocd-ocd
+
+#Concetto Principale
+Head Concept Name : ocd
+
+#Concetto Modificatore
+Modifier Concept Name : ocd
+
+head, IntrusiveThoughts:              0.95
+head, RepetitiveActions:              0.87
+head, ContaminationConcernsWashing:   0.79
+head, Anxiety:                        0.71
+head, Concerns:                       0.63
+
+modifier, IntrusiveThoughts:              0.95
+modifier, RepetitiveActions:              0.87
+modifier, ContaminationConcernsWashing:   0.79
+modifier, Anxiety:                        0.71
+modifier, Concerns:                       0.63
+
+T(modifier), IntrusiveThoughts, 0.95
+T(modifier), RepetitiveActions, 0.87
+T(modifier), ContaminationConcernsWashing, 0.79
+T(modifier), Anxiety, 0.71
+T(modifier), Concerns, 0.63
+
+T(head), IntrusiveThoughts, 0.95
+T(head), RepetitiveActions, 0.87
+T(head), ContaminationConcernsWashing, 0.79
+T(head), Anxiety, 0.71
+T(head), Concerns, 0.63
+

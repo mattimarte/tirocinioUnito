@@ -1,0 +1,43 @@
+#Title composizione
+Title : wpo-sp
+
+#Concetto Principale
+Head Concept Name : wpo
+
+#Concetto Modificatore
+Modifier Concept Name : sp
+
+head, Anxiety:            0.95
+head, SleepDifficulties:  0.87
+head, Fatigue:            0.79
+head, Guilt:              0.71
+head, AppetiteChanges:    0.63
+
+modifier, Anxiety:            0.95
+modifier, Avoidance:          0.91
+modifier, Blushing:           0.87
+modifier, Sweating:           0.83
+modifier, Palpitations:       0.79
+modifier, MuscleTension:      0.75
+modifier, Confusion:          0.71
+modifier, AbdominalDistress:  0.67
+modifier, Diarrhea:           0.63
+modifier, Fear:               0.59
+
+T(modifier), Anxiety, 0.95
+T(modifier), Avoidance, 0.91
+T(modifier), Blushing, 0.87
+T(modifier), Sweating, 0.83
+T(modifier), Palpitations, 0.79
+T(modifier), MuscleTension, 0.75
+T(modifier), Confusion, 0.71
+T(modifier), AbdominalDistress, 0.67
+T(modifier), Diarrhea, 0.63
+T(modifier), Fear, 0.59
+
+T(head), Anxiety, 0.95
+T(head), SleepDifficulties, 0.87
+T(head), Fatigue, 0.79
+T(head), Guilt, 0.71
+T(head), AppetiteChanges, 0.63
+

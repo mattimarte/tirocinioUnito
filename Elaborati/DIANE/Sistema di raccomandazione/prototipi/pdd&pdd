@@ -1,0 +1,45 @@
+#Title composizione
+Title : pdd-pdd
+
+#Concetto Principale
+Head Concept Name : pdd
+
+#Concetto Modificatore
+Modifier Concept Name : pdd
+
+head, AppetiteChanges:    0.95
+head, Fatigue:            0.90
+head, Hypersomnia:        0.85
+head, Insomnia:           0.80
+head, LackOfSelfEsteem:   0.75
+head, LowEnergy:          0.70
+head, PoorConcentration:  0.65
+head, SleepDifficulties:  0.60
+
+modifier, AppetiteChanges:    0.95
+modifier, Fatigue:            0.90
+modifier, Hypersomnia:        0.85
+modifier, Insomnia:           0.80
+modifier, LackOfSelfEsteem:   0.75
+modifier, LowEnergy:          0.70
+modifier, PoorConcentration:  0.65
+modifier, SleepDifficulties:  0.60
+
+T(modifier), AppetiteChanges, 0.95
+T(modifier), Fatigue, 0.9
+T(modifier), Hypersomnia, 0.85
+T(modifier), Insomnia, 0.8
+T(modifier), LackOfSelfEsteem, 0.75
+T(modifier), LowEnergy, 0.7
+T(modifier), PoorConcentration, 0.65
+T(modifier), SleepDifficulties, 0.6
+
+T(head), AppetiteChanges, 0.95
+T(head), Fatigue, 0.9
+T(head), Hypersomnia, 0.85
+T(head), Insomnia, 0.8
+T(head), LackOfSelfEsteem, 0.75
+T(head), LowEnergy, 0.7
+T(head), PoorConcentration, 0.65
+T(head), SleepDifficulties, 0.6
+

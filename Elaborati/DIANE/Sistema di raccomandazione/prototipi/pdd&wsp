@@ -1,0 +1,43 @@
+#Title composizione
+Title : pdd-wsp
+
+#Concetto Principale
+Head Concept Name : pdd
+
+#Concetto Modificatore
+Modifier Concept Name : wsp
+
+head, AppetiteChanges:    0.95
+head, Fatigue:            0.90
+head, Hypersomnia:        0.85
+head, Insomnia:           0.80
+head, LackOfSelfEsteem:   0.75
+head, LowEnergy:          0.70
+head, PoorConcentration:  0.65
+head, SleepDifficulties:  0.60
+
+modifier, Hypersomnia:        0.95
+modifier, AppetiteChanges:    0.89
+modifier, WeightChanges:      0.84
+modifier, Fatigue:            0.78
+modifier, Insomnia:           0.72
+modifier, Pessimism:          0.67
+modifier, PoorConcentration:  0.61
+
+T(modifier), Hypersomnia, 0.95
+T(modifier), AppetiteChanges, 0.89
+T(modifier), WeightChanges, 0.84
+T(modifier), Fatigue, 0.78
+T(modifier), Insomnia, 0.72
+T(modifier), Pessimism, 0.67
+T(modifier), PoorConcentration, 0.61
+
+T(head), AppetiteChanges, 0.95
+T(head), Fatigue, 0.9
+T(head), Hypersomnia, 0.85
+T(head), Insomnia, 0.8
+T(head), LackOfSelfEsteem, 0.75
+T(head), LowEnergy, 0.7
+T(head), PoorConcentration, 0.65
+T(head), SleepDifficulties, 0.6
+

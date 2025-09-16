@@ -1,0 +1,39 @@
+#Title composizione
+Title : waf-wsp
+
+#Concetto Principale
+Head Concept Name : waf
+
+#Concetto Modificatore
+Modifier Concept Name : wsp
+
+head, AppetiteChanges:    0.95
+head, WeightChanges:      0.88
+head, Hypersomnia:        0.82
+head, Drowsiness:         0.75
+head, Anhedonia:          0.68
+head, Fatigue:            0.62
+
+modifier, Hypersomnia:        0.95
+modifier, AppetiteChanges:    0.89
+modifier, WeightChanges:      0.84
+modifier, Fatigue:            0.78
+modifier, Insomnia:           0.72
+modifier, Pessimism:          0.67
+modifier, PoorConcentration:  0.61
+
+T(modifier), Hypersomnia, 0.95
+T(modifier), AppetiteChanges, 0.89
+T(modifier), WeightChanges, 0.84
+T(modifier), Fatigue, 0.78
+T(modifier), Insomnia, 0.72
+T(modifier), Pessimism, 0.67
+T(modifier), PoorConcentration, 0.61
+
+T(head), AppetiteChanges, 0.95
+T(head), WeightChanges, 0.88
+T(head), Hypersomnia, 0.82
+T(head), Drowsiness, 0.75
+T(head), Anhedonia, 0.68
+T(head), Fatigue, 0.62
+

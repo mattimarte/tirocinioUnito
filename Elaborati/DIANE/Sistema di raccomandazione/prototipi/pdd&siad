@@ -1,0 +1,41 @@
+#Title composizione
+Title : pdd-siad
+
+#Concetto Principale
+Head Concept Name : pdd
+
+#Concetto Modificatore
+Modifier Concept Name : siad
+
+head, AppetiteChanges:    0.95
+head, Fatigue:            0.90
+head, Hypersomnia:        0.85
+head, Insomnia:           0.80
+head, LackOfSelfEsteem:   0.75
+head, LowEnergy:          0.70
+head, PoorConcentration:  0.65
+head, SleepDifficulties:  0.60
+
+modifier, Palpitations:   0.95
+modifier, Sweating:       0.88
+modifier, Trembling:      0.82
+modifier, Anxiety:        0.75
+modifier, Nausea:         0.68
+modifier, Dizziness:      0.62
+
+T(modifier), Palpitations, 0.95
+T(modifier), Sweating, 0.88
+T(modifier), Trembling, 0.82
+T(modifier), Anxiety, 0.75
+T(modifier), Nausea, 0.68
+T(modifier), Dizziness, 0.62
+
+T(head), AppetiteChanges, 0.95
+T(head), Fatigue, 0.9
+T(head), Hypersomnia, 0.85
+T(head), Insomnia, 0.8
+T(head), LackOfSelfEsteem, 0.75
+T(head), LowEnergy, 0.7
+T(head), PoorConcentration, 0.65
+T(head), SleepDifficulties, 0.6
+

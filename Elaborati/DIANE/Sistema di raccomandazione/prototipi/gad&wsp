@@ -1,0 +1,71 @@
+#Title composizione
+Title : gad-wsp
+
+#Concetto Principale
+Head Concept Name : gad
+
+#Concetto Modificatore
+Modifier Concept Name : wsp
+
+head, Anxiety:                0.95
+head, Apprehension:           0.93
+head, Concerns:               0.91
+head, PersistentApprehension: 0.90
+head, Restlessness:           0.88
+head, Ediginess:              0.86
+head, MuscleTension:          0.84
+head, Insomnia:               0.82
+head, PoorConcentration:      0.81
+head, Irritability:           0.79
+head, Fatigue:                0.77
+head, Headaches:              0.75
+head, HeartPalpitations:      0.73
+head, Palpitations:           0.72
+head, Nausea:                 0.70
+head, Vomiting:               0.68
+head, Unease:                 0.66
+head, Trembling:              0.64
+head, AppetiteChanges:        0.63
+head, Diarrhea:               0.61
+head, Fear:                   0.59
+head, Nervousness:            0.57
+
+modifier, Hypersomnia:        0.95
+modifier, AppetiteChanges:    0.89
+modifier, WeightChanges:      0.84
+modifier, Fatigue:            0.78
+modifier, Insomnia:           0.72
+modifier, Pessimism:          0.67
+modifier, PoorConcentration:  0.61
+
+T(modifier), Hypersomnia, 0.95
+T(modifier), AppetiteChanges, 0.89
+T(modifier), WeightChanges, 0.84
+T(modifier), Fatigue, 0.78
+T(modifier), Insomnia, 0.72
+T(modifier), Pessimism, 0.67
+T(modifier), PoorConcentration, 0.61
+
+T(head), Anxiety, 0.95
+T(head), Apprehension, 0.93
+T(head), Concerns, 0.91
+T(head), PersistentApprehension, 0.9
+T(head), Restlessness, 0.88
+T(head), Ediginess, 0.86
+T(head), MuscleTension, 0.84
+T(head), Insomnia, 0.82
+T(head), PoorConcentration, 0.81
+T(head), Irritability, 0.79
+T(head), Fatigue, 0.77
+T(head), Headaches, 0.75
+T(head), HeartPalpitations, 0.73
+T(head), Palpitations, 0.72
+T(head), Nausea, 0.7
+T(head), Vomiting, 0.68
+T(head), Unease, 0.66
+T(head), Trembling, 0.64
+T(head), AppetiteChanges, 0.63
+T(head), Diarrhea, 0.61
+T(head), Fear, 0.59
+T(head), Nervousness, 0.57
+

@@ -1,0 +1,73 @@
+#Title composizione
+Title : pa-pd
+
+#Concetto Principale
+Head Concept Name : pa
+
+#Concetto Modificatore
+Modifier Concept Name : pd
+
+head, Anxiety:                0.95
+head, Dysphoria:              0.92
+head, Apprehension:           0.89
+head, Unease:                 0.86
+head, PersistentApprehension: 0.83
+head, MuscleTension:          0.80
+head, Restlessness:           0.77
+head, Ediginess:              0.74
+head, PoorConcentration:      0.71
+head, Insomnia:               0.68
+head, Irritability:           0.65
+head, Headaches:              0.62
+head, Palpitations:           0.59
+
+modifier, Palpitations:       0.95
+modifier, HeartPalpitations:  0.93
+modifier, Sweating:           0.90
+modifier, Trembling:          0.88
+modifier, Breathlessness:     0.85
+modifier, ChestPain:          0.83
+modifier, Choking:            0.80
+modifier, Dizziness:          0.78
+modifier, Depersonalization:  0.75
+modifier, Fear:               0.73
+modifier, Apprehension:       0.70
+modifier, Avoidance:          0.68
+modifier, Insomnia:           0.65
+modifier, Anxiety:            0.63
+modifier, Concerns:           0.60
+modifier, AbdominalDistress:  0.58
+modifier, Nausea:             0.55
+
+T(modifier), Palpitations, 0.95
+T(modifier), HeartPalpitations, 0.93
+T(modifier), Sweating, 0.9
+T(modifier), Trembling, 0.88
+T(modifier), Breathlessness, 0.85
+T(modifier), ChestPain, 0.83
+T(modifier), Choking, 0.8
+T(modifier), Dizziness, 0.78
+T(modifier), Depersonalization, 0.75
+T(modifier), Fear, 0.73
+T(modifier), Apprehension, 0.7
+T(modifier), Avoidance, 0.68
+T(modifier), Insomnia, 0.65
+T(modifier), Anxiety, 0.63
+T(modifier), Concerns, 0.6
+T(modifier), AbdominalDistress, 0.58
+T(modifier), Nausea, 0.55
+
+T(head), Anxiety, 0.95
+T(head), Dysphoria, 0.92
+T(head), Apprehension, 0.89
+T(head), Unease, 0.86
+T(head), PersistentApprehension, 0.83
+T(head), MuscleTension, 0.8
+T(head), Restlessness, 0.77
+T(head), Ediginess, 0.74
+T(head), PoorConcentration, 0.71
+T(head), Insomnia, 0.68
+T(head), Irritability, 0.65
+T(head), Headaches, 0.62
+T(head), Palpitations, 0.59
+

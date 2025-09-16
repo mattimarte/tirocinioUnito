@@ -1,0 +1,51 @@
+#Title composizione
+Title : wmif-sp
+
+#Concetto Principale
+Head Concept Name : wmif
+
+#Concetto Modificatore
+Modifier Concept Name : sp
+
+head, Sadness:                0.95
+head, LossOfInterest:         0.91
+head, Fatigue:                0.86
+head, PsychomotorRetardation: 0.82
+head, Guilt:                  0.77
+head, SuicidalThoughts:       0.73
+head, Irritability:           0.69
+head, Agitation:              0.64
+head, Insomnia:               0.60
+
+modifier, Anxiety:            0.95
+modifier, Avoidance:          0.91
+modifier, Blushing:           0.87
+modifier, Sweating:           0.83
+modifier, Palpitations:       0.79
+modifier, MuscleTension:      0.75
+modifier, Confusion:          0.71
+modifier, AbdominalDistress:  0.67
+modifier, Diarrhea:           0.63
+modifier, Fear:               0.59
+
+T(modifier), Anxiety, 0.95
+T(modifier), Avoidance, 0.91
+T(modifier), Blushing, 0.87
+T(modifier), Sweating, 0.83
+T(modifier), Palpitations, 0.79
+T(modifier), MuscleTension, 0.75
+T(modifier), Confusion, 0.71
+T(modifier), AbdominalDistress, 0.67
+T(modifier), Diarrhea, 0.63
+T(modifier), Fear, 0.59
+
+T(head), Sadness, 0.95
+T(head), LossOfInterest, 0.91
+T(head), Fatigue, 0.86
+T(head), PsychomotorRetardation, 0.82
+T(head), Guilt, 0.77
+T(head), SuicidalThoughts, 0.73
+T(head), Irritability, 0.69
+T(head), Agitation, 0.64
+T(head), Insomnia, 0.6
+

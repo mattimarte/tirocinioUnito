@@ -1,0 +1,63 @@
+#Title composizione
+Title : ptsd-pattack
+
+#Concetto Principale
+Head Concept Name : ptsd
+
+#Concetto Modificatore
+Modifier Concept Name : pattack
+
+head, TraumaticMemories:          0.95
+head, Flashbacks:                 0.91
+head, Nightmares:                 0.87
+head, Avoidance:                  0.83
+head, Numbing:                    0.79
+head, IntenseStartleExperience:   0.75
+head, Insomnia:                   0.71
+head, Irritability:               0.67
+head, PoorConcentration:          0.63
+head, Anxiety:                    0.59
+
+modifier, Palpitations:       0.95
+modifier, HeartPalpitations:  0.92
+modifier, Sweating:           0.90
+modifier, Trembling:          0.87
+modifier, Breathlessness:     0.84
+modifier, ChestPain:          0.82
+modifier, Nausea:             0.79
+modifier, AbdominalDistress:  0.76
+modifier, Dizziness:          0.73
+modifier, Derealization:      0.71
+modifier, Depersonalization:  0.68
+modifier, Fear:               0.65
+modifier, Apprehension:       0.63
+modifier, Paresthesias:       0.60
+modifier, Unease:             0.57
+
+T(modifier), Palpitations, 0.95
+T(modifier), HeartPalpitations, 0.92
+T(modifier), Sweating, 0.9
+T(modifier), Trembling, 0.87
+T(modifier), Breathlessness, 0.84
+T(modifier), ChestPain, 0.82
+T(modifier), Nausea, 0.79
+T(modifier), AbdominalDistress, 0.76
+T(modifier), Dizziness, 0.73
+T(modifier), Derealization, 0.71
+T(modifier), Depersonalization, 0.68
+T(modifier), Fear, 0.65
+T(modifier), Apprehension, 0.63
+T(modifier), Paresthesias, 0.6
+T(modifier), Unease, 0.57
+
+T(head), TraumaticMemories, 0.95
+T(head), Flashbacks, 0.91
+T(head), Nightmares, 0.87
+T(head), Avoidance, 0.83
+T(head), Numbing, 0.79
+T(head), IntenseStartleExperience, 0.75
+T(head), Insomnia, 0.71
+T(head), Irritability, 0.67
+T(head), PoorConcentration, 0.63
+T(head), Anxiety, 0.59
+

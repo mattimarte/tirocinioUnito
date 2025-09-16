@@ -1,0 +1,37 @@
+#Title composizione
+Title : ocd-wsp
+
+#Concetto Principale
+Head Concept Name : ocd
+
+#Concetto Modificatore
+Modifier Concept Name : wsp
+
+head, IntrusiveThoughts:              0.95
+head, RepetitiveActions:              0.87
+head, ContaminationConcernsWashing:   0.79
+head, Anxiety:                        0.71
+head, Concerns:                       0.63
+
+modifier, Hypersomnia:        0.95
+modifier, AppetiteChanges:    0.89
+modifier, WeightChanges:      0.84
+modifier, Fatigue:            0.78
+modifier, Insomnia:           0.72
+modifier, Pessimism:          0.67
+modifier, PoorConcentration:  0.61
+
+T(modifier), Hypersomnia, 0.95
+T(modifier), AppetiteChanges, 0.89
+T(modifier), WeightChanges, 0.84
+T(modifier), Fatigue, 0.78
+T(modifier), Insomnia, 0.72
+T(modifier), Pessimism, 0.67
+T(modifier), PoorConcentration, 0.61
+
+T(head), IntrusiveThoughts, 0.95
+T(head), RepetitiveActions, 0.87
+T(head), ContaminationConcernsWashing, 0.79
+T(head), Anxiety, 0.71
+T(head), Concerns, 0.63
+

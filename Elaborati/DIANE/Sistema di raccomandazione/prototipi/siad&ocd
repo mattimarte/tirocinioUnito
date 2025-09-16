@@ -1,0 +1,35 @@
+#Title composizione
+Title : siad-ocd
+
+#Concetto Principale
+Head Concept Name : siad
+
+#Concetto Modificatore
+Modifier Concept Name : ocd
+
+head, Palpitations:   0.95
+head, Sweating:       0.88
+head, Trembling:      0.82
+head, Anxiety:        0.75
+head, Nausea:         0.68
+head, Dizziness:      0.62
+
+modifier, IntrusiveThoughts:              0.95
+modifier, RepetitiveActions:              0.87
+modifier, ContaminationConcernsWashing:   0.79
+modifier, Anxiety:                        0.71
+modifier, Concerns:                       0.63
+
+T(modifier), IntrusiveThoughts, 0.95
+T(modifier), RepetitiveActions, 0.87
+T(modifier), ContaminationConcernsWashing, 0.79
+T(modifier), Anxiety, 0.71
+T(modifier), Concerns, 0.63
+
+T(head), Palpitations, 0.95
+T(head), Sweating, 0.88
+T(head), Trembling, 0.82
+T(head), Anxiety, 0.75
+T(head), Nausea, 0.68
+T(head), Dizziness, 0.62
+

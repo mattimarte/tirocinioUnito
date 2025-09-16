@@ -1,0 +1,33 @@
+#Title composizione
+Title : wpo-ocd
+
+#Concetto Principale
+Head Concept Name : wpo
+
+#Concetto Modificatore
+Modifier Concept Name : ocd
+
+head, Anxiety:            0.95
+head, SleepDifficulties:  0.87
+head, Fatigue:            0.79
+head, Guilt:              0.71
+head, AppetiteChanges:    0.63
+
+modifier, IntrusiveThoughts:              0.95
+modifier, RepetitiveActions:              0.87
+modifier, ContaminationConcernsWashing:   0.79
+modifier, Anxiety:                        0.71
+modifier, Concerns:                       0.63
+
+T(modifier), IntrusiveThoughts, 0.95
+T(modifier), RepetitiveActions, 0.87
+T(modifier), ContaminationConcernsWashing, 0.79
+T(modifier), Anxiety, 0.71
+T(modifier), Concerns, 0.63
+
+T(head), Anxiety, 0.95
+T(head), SleepDifficulties, 0.87
+T(head), Fatigue, 0.79
+T(head), Guilt, 0.71
+T(head), AppetiteChanges, 0.63
+

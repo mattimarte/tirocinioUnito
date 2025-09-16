@@ -1,0 +1,41 @@
+#Title composizione
+Title : sad-wsp
+
+#Concetto Principale
+Head Concept Name : sad
+
+#Concetto Modificatore
+Modifier Concept Name : wsp
+
+head, Anxiety:                0.95
+head, Fear:                   0.89
+head, PersistentApprehension: 0.84
+head, Palpitations:           0.78
+head, Sweating:               0.72
+head, AbdominalDistress:      0.67
+head, Diarrhea:               0.61
+
+modifier, Hypersomnia:        0.95
+modifier, AppetiteChanges:    0.89
+modifier, WeightChanges:      0.84
+modifier, Fatigue:            0.78
+modifier, Insomnia:           0.72
+modifier, Pessimism:          0.67
+modifier, PoorConcentration:  0.61
+
+T(modifier), Hypersomnia, 0.95
+T(modifier), AppetiteChanges, 0.89
+T(modifier), WeightChanges, 0.84
+T(modifier), Fatigue, 0.78
+T(modifier), Insomnia, 0.72
+T(modifier), Pessimism, 0.67
+T(modifier), PoorConcentration, 0.61
+
+T(head), Anxiety, 0.95
+T(head), Fear, 0.89
+T(head), PersistentApprehension, 0.84
+T(head), Palpitations, 0.78
+T(head), Sweating, 0.72
+T(head), AbdominalDistress, 0.67
+T(head), Diarrhea, 0.61
+

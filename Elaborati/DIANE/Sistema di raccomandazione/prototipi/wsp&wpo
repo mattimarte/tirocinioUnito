@@ -1,0 +1,37 @@
+#Title composizione
+Title : wsp-wpo
+
+#Concetto Principale
+Head Concept Name : wsp
+
+#Concetto Modificatore
+Modifier Concept Name : wpo
+
+head, Hypersomnia:        0.95
+head, AppetiteChanges:    0.89
+head, WeightChanges:      0.84
+head, Fatigue:            0.78
+head, Insomnia:           0.72
+head, Pessimism:          0.67
+head, PoorConcentration:  0.61
+
+modifier, Anxiety:            0.95
+modifier, SleepDifficulties:  0.87
+modifier, Fatigue:            0.79
+modifier, Guilt:              0.71
+modifier, AppetiteChanges:    0.63
+
+T(modifier), Anxiety, 0.95
+T(modifier), SleepDifficulties, 0.87
+T(modifier), Fatigue, 0.79
+T(modifier), Guilt, 0.71
+T(modifier), AppetiteChanges, 0.63
+
+T(head), Hypersomnia, 0.95
+T(head), AppetiteChanges, 0.89
+T(head), WeightChanges, 0.84
+T(head), Fatigue, 0.78
+T(head), Insomnia, 0.72
+T(head), Pessimism, 0.67
+T(head), PoorConcentration, 0.61
+

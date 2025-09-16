@@ -1,0 +1,39 @@
+#Title composizione
+Title : wmef-ocd
+
+#Concetto Principale
+Head Concept Name : wmef
+
+#Concetto Modificatore
+Modifier Concept Name : ocd
+
+head, Anhedonia:              0.95
+head, Insomnia:               0.90
+head, PsychomotorRetardation: 0.85
+head, Agitation:              0.80
+head, AppetiteChanges:        0.75
+head, WeightChanges:          0.70
+head, Guilt:                  0.65
+head, LossOfInterest:         0.60
+
+modifier, IntrusiveThoughts:              0.95
+modifier, RepetitiveActions:              0.87
+modifier, ContaminationConcernsWashing:   0.79
+modifier, Anxiety:                        0.71
+modifier, Concerns:                       0.63
+
+T(modifier), IntrusiveThoughts, 0.95
+T(modifier), RepetitiveActions, 0.87
+T(modifier), ContaminationConcernsWashing, 0.79
+T(modifier), Anxiety, 0.71
+T(modifier), Concerns, 0.63
+
+T(head), Anhedonia, 0.95
+T(head), Insomnia, 0.9
+T(head), PsychomotorRetardation, 0.85
+T(head), Agitation, 0.8
+T(head), AppetiteChanges, 0.75
+T(head), WeightChanges, 0.7
+T(head), Guilt, 0.65
+T(head), LossOfInterest, 0.6
+

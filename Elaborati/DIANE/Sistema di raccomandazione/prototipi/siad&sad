@@ -1,0 +1,39 @@
+#Title composizione
+Title : siad-sad
+
+#Concetto Principale
+Head Concept Name : siad
+
+#Concetto Modificatore
+Modifier Concept Name : sad
+
+head, Palpitations:   0.95
+head, Sweating:       0.88
+head, Trembling:      0.82
+head, Anxiety:        0.75
+head, Nausea:         0.68
+head, Dizziness:      0.62
+
+modifier, Anxiety:                0.95
+modifier, Fear:                   0.89
+modifier, PersistentApprehension: 0.84
+modifier, Palpitations:           0.78
+modifier, Sweating:               0.72
+modifier, AbdominalDistress:      0.67
+modifier, Diarrhea:               0.61
+
+T(modifier), Anxiety, 0.95
+T(modifier), Fear, 0.89
+T(modifier), PersistentApprehension, 0.84
+T(modifier), Palpitations, 0.78
+T(modifier), Sweating, 0.72
+T(modifier), AbdominalDistress, 0.67
+T(modifier), Diarrhea, 0.61
+
+T(head), Palpitations, 0.95
+T(head), Sweating, 0.88
+T(head), Trembling, 0.82
+T(head), Anxiety, 0.75
+T(head), Nausea, 0.68
+T(head), Dizziness, 0.62
+

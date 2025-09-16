@@ -1,0 +1,71 @@
+#Title composizione
+Title : pattack-mde
+
+#Concetto Principale
+Head Concept Name : pattack
+
+#Concetto Modificatore
+Modifier Concept Name : mde
+
+head, Palpitations:       0.95
+head, HeartPalpitations:  0.92
+head, Sweating:           0.90
+head, Trembling:          0.87
+head, Breathlessness:     0.84
+head, ChestPain:          0.82
+head, Nausea:             0.79
+head, AbdominalDistress:  0.76
+head, Dizziness:          0.73
+head, Derealization:      0.71
+head, Depersonalization:  0.68
+head, Fear:               0.65
+head, Apprehension:       0.63
+head, Paresthesias:       0.60
+head, Unease:             0.57
+
+modifier, Sadness:                0.95
+modifier, LossOfInterest:         0.92
+modifier, Anhedonia:              0.89
+modifier, Insomnia:               0.86
+modifier, AppetiteChanges:        0.83
+modifier, WeightChanges:          0.81
+modifier, Fatigue:                0.78
+modifier, PoorConcentration:      0.75
+modifier, Guilt:                  0.72
+modifier, LackOfSelfEsteem:       0.69
+modifier, PsychomotorRetardation: 0.66
+modifier, SuicidalThoughts:       0.63
+modifier, Agitation:              0.60
+modifier, SleepDifficulties:      0.57
+
+T(modifier), Sadness, 0.95
+T(modifier), LossOfInterest, 0.92
+T(modifier), Anhedonia, 0.89
+T(modifier), Insomnia, 0.86
+T(modifier), AppetiteChanges, 0.83
+T(modifier), WeightChanges, 0.81
+T(modifier), Fatigue, 0.78
+T(modifier), PoorConcentration, 0.75
+T(modifier), Guilt, 0.72
+T(modifier), LackOfSelfEsteem, 0.69
+T(modifier), PsychomotorRetardation, 0.66
+T(modifier), SuicidalThoughts, 0.63
+T(modifier), Agitation, 0.6
+T(modifier), SleepDifficulties, 0.57
+
+T(head), Palpitations, 0.95
+T(head), HeartPalpitations, 0.92
+T(head), Sweating, 0.9
+T(head), Trembling, 0.87
+T(head), Breathlessness, 0.84
+T(head), ChestPain, 0.82
+T(head), Nausea, 0.79
+T(head), AbdominalDistress, 0.76
+T(head), Dizziness, 0.73
+T(head), Derealization, 0.71
+T(head), Depersonalization, 0.68
+T(head), Fear, 0.65
+T(head), Apprehension, 0.63
+T(head), Paresthesias, 0.6
+T(head), Unease, 0.57
+

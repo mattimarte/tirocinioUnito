@@ -1,0 +1,83 @@
+#Title composizione
+Title : pdd-dme
+
+#Concetto Principale
+Head Concept Name : pdd
+
+#Concetto Modificatore
+Modifier Concept Name : dme
+
+head, AppetiteChanges:    0.95
+head, Fatigue:            0.90
+head, Hypersomnia:        0.85
+head, Insomnia:           0.80
+head, LackOfSelfEsteem:   0.75
+head, LowEnergy:          0.70
+head, PoorConcentration:  0.65
+head, SleepDifficulties:  0.60
+
+modifier, Sadness:                0.95
+modifier, Anhedonia:              0.94
+modifier, LossOfInterest:         0.92
+modifier, Insomnia:               0.91
+modifier, AppetiteChanges:        0.89
+modifier, WeightChanges:          0.88
+modifier, Fatigue:                0.86
+modifier, PoorConcentration:      0.85
+modifier, Guilt:                  0.83
+modifier, LackOfSelfEsteem:       0.82
+modifier, PsychomotorRetardation: 0.80
+modifier, SuicidalThoughts:       0.79
+modifier, NegativeThinking:       0.77
+modifier, Agitation:              0.76
+modifier, LossOfSexDrive:         0.74
+modifier, Headaches:              0.73
+modifier, NeglectAppearence:      0.71
+modifier, Anxiety:                0.70
+modifier, Hallucinations:         0.68
+modifier, Hopelessness:           0.67
+modifier, Fear:                   0.65
+modifier, Anger:                  0.64
+modifier, Isolation:              0.62
+modifier, SuicidalBehavior:       0.61
+modifier, PersistentApprehension: 0.59
+modifier, Hypersomnia:            0.58
+modifier, Delusions:              0.56
+
+T(modifier), Sadness, 0.95
+T(modifier), Anhedonia, 0.94
+T(modifier), LossOfInterest, 0.92
+T(modifier), Insomnia, 0.91
+T(modifier), AppetiteChanges, 0.89
+T(modifier), WeightChanges, 0.88
+T(modifier), Fatigue, 0.86
+T(modifier), PoorConcentration, 0.85
+T(modifier), Guilt, 0.83
+T(modifier), LackOfSelfEsteem, 0.82
+T(modifier), PsychomotorRetardation, 0.8
+T(modifier), SuicidalThoughts, 0.79
+T(modifier), NegativeThinking, 0.77
+T(modifier), Agitation, 0.76
+T(modifier), LossOfSexDrive, 0.74
+T(modifier), Headaches, 0.73
+T(modifier), NeglectAppearence, 0.71
+T(modifier), Anxiety, 0.7
+T(modifier), Hallucinations, 0.68
+T(modifier), Hopelessness, 0.67
+T(modifier), Fear, 0.65
+T(modifier), Anger, 0.64
+T(modifier), Isolation, 0.62
+T(modifier), SuicidalBehavior, 0.61
+T(modifier), PersistentApprehension, 0.59
+T(modifier), Hypersomnia, 0.58
+T(modifier), Delusions, 0.56
+
+T(head), AppetiteChanges, 0.95
+T(head), Fatigue, 0.9
+T(head), Hypersomnia, 0.85
+T(head), Insomnia, 0.8
+T(head), LackOfSelfEsteem, 0.75
+T(head), LowEnergy, 0.7
+T(head), PoorConcentration, 0.65
+T(head), SleepDifficulties, 0.6
+

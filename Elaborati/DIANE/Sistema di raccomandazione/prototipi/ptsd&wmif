@@ -1,0 +1,51 @@
+#Title composizione
+Title : ptsd-wmif
+
+#Concetto Principale
+Head Concept Name : ptsd
+
+#Concetto Modificatore
+Modifier Concept Name : wmif
+
+head, TraumaticMemories:          0.95
+head, Flashbacks:                 0.91
+head, Nightmares:                 0.87
+head, Avoidance:                  0.83
+head, Numbing:                    0.79
+head, IntenseStartleExperience:   0.75
+head, Insomnia:                   0.71
+head, Irritability:               0.67
+head, PoorConcentration:          0.63
+head, Anxiety:                    0.59
+
+modifier, Sadness:                0.95
+modifier, LossOfInterest:         0.91
+modifier, Fatigue:                0.86
+modifier, PsychomotorRetardation: 0.82
+modifier, Guilt:                  0.77
+modifier, SuicidalThoughts:       0.73
+modifier, Irritability:           0.69
+modifier, Agitation:              0.64
+modifier, Insomnia:               0.60
+
+T(modifier), Sadness, 0.95
+T(modifier), LossOfInterest, 0.91
+T(modifier), Fatigue, 0.86
+T(modifier), PsychomotorRetardation, 0.82
+T(modifier), Guilt, 0.77
+T(modifier), SuicidalThoughts, 0.73
+T(modifier), Irritability, 0.69
+T(modifier), Agitation, 0.64
+T(modifier), Insomnia, 0.6
+
+T(head), TraumaticMemories, 0.95
+T(head), Flashbacks, 0.91
+T(head), Nightmares, 0.87
+T(head), Avoidance, 0.83
+T(head), Numbing, 0.79
+T(head), IntenseStartleExperience, 0.75
+T(head), Insomnia, 0.71
+T(head), Irritability, 0.67
+T(head), PoorConcentration, 0.63
+T(head), Anxiety, 0.59
+
