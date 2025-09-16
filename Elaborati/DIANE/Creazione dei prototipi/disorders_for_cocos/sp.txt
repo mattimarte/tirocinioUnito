@@ -1,0 +1,10 @@
+Anxiety:            0.95
+Avoidance:          0.91
+Blushing:           0.87
+Sweating:           0.83
+Palpitations:       0.79
+MuscleTension:      0.75
+Confusion:          0.71
+AbdominalDistress:  0.67
+Diarrhea:           0.63
+Fear:               0.59

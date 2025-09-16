@@ -1,0 +1,6 @@
+Palpitations:   0.95
+Sweating:       0.88
+Trembling:      0.82
+Anxiety:        0.75
+Nausea:         0.68
+Dizziness:      0.62

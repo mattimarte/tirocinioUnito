@@ -1,0 +1,8 @@
+Anhedonia:              0.95
+Insomnia:               0.90
+PsychomotorRetardation: 0.85
+Agitation:              0.80
+AppetiteChanges:        0.75
+WeightChanges:          0.70
+Guilt:                  0.65
+LossOfInterest:         0.60

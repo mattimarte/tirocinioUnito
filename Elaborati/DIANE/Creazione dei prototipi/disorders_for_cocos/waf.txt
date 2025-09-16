@@ -1,0 +1,6 @@
+AppetiteChanges:    0.95
+WeightChanges:      0.88
+Hypersomnia:        0.82
+Drowsiness:         0.75
+Anhedonia:          0.68
+Fatigue:            0.62

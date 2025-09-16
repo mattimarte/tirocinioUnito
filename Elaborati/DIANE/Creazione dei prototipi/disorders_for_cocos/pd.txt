@@ -1,0 +1,17 @@
+Palpitations:       0.95
+HeartPalpitations:  0.93
+Sweating:           0.90
+Trembling:          0.88
+Breathlessness:     0.85
+ChestPain:          0.83
+Choking:            0.80
+Dizziness:          0.78
+Depersonalization:  0.75
+Fear:               0.73
+Apprehension:       0.70
+Avoidance:          0.68
+Insomnia:           0.65
+Anxiety:            0.63
+Concerns:           0.60
+AbdominalDistress:  0.58
+Nausea:             0.55

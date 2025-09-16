@@ -1,0 +1,15 @@
+Palpitations:       0.95
+HeartPalpitations:  0.92
+Sweating:           0.90
+Trembling:          0.87
+Breathlessness:     0.84
+ChestPain:          0.82
+Nausea:             0.79
+AbdominalDistress:  0.76
+Dizziness:          0.73
+Derealization:      0.71
+Depersonalization:  0.68
+Fear:               0.65
+Apprehension:       0.63
+Paresthesias:       0.60
+Unease:             0.57

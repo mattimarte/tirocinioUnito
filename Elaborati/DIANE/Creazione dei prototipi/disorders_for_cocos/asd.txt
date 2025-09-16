@@ -1,0 +1,17 @@
+TraumaticMemories:      0.95
+Flashbacks:             0.93
+Nightmares:             0.90
+Depersonalization:      0.88
+Derealization:          0.85
+ReducedAwareness:       0.83
+Avoidance:              0.81
+Insomnia:               0.78
+Irritability:           0.76
+PoorConcentration:      0.73
+Startle:                0.71
+Numbing:                0.69
+Restlessness:           0.66
+Guilt:                  0.64
+Anxiety:                0.61
+DissociativeAmnesia:    0.59
+PersistentApprehension: 0.57

@@ -1,0 +1,14 @@
+Sadness:                0.95
+LossOfInterest:         0.92
+Anhedonia:              0.89
+Insomnia:               0.86
+AppetiteChanges:        0.83
+WeightChanges:          0.81
+Fatigue:                0.78
+PoorConcentration:      0.75
+Guilt:                  0.72
+LackOfSelfEsteem:       0.69
+PsychomotorRetardation: 0.66
+SuicidalThoughts:       0.63
+Agitation:              0.60
+SleepDifficulties:      0.57

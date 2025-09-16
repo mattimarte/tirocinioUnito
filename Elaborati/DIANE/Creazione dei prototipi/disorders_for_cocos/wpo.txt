@@ -1,0 +1,5 @@
+Anxiety:            0.95
+SleepDifficulties:  0.87
+Fatigue:            0.79
+Guilt:              0.71
+AppetiteChanges:    0.63

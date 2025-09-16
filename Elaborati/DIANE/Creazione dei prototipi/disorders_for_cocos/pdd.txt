@@ -1,0 +1,8 @@
+AppetiteChanges:    0.95
+Fatigue:            0.90
+Hypersomnia:        0.85
+Insomnia:           0.80
+LackOfSelfEsteem:   0.75
+LowEnergy:          0.70
+PoorConcentration:  0.65
+SleepDifficulties:  0.60

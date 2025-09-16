@@ -1,0 +1,9 @@
+Sadness:                0.95
+LossOfInterest:         0.91
+Fatigue:                0.86
+PsychomotorRetardation: 0.82
+Guilt:                  0.77
+SuicidalThoughts:       0.73
+Irritability:           0.69
+Agitation:              0.64
+Insomnia:               0.60

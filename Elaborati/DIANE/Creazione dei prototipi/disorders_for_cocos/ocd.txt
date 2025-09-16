@@ -1,0 +1,5 @@
+IntrusiveThoughts:              0.95
+RepetitiveActions:              0.87
+ContaminationConcernsWashing:   0.79
+Anxiety:                        0.71
+Concerns:                       0.63

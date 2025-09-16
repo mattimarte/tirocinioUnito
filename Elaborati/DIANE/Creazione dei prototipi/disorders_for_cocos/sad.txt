@@ -1,0 +1,7 @@
+Anxiety:                0.95
+Fear:                   0.89
+PersistentApprehension: 0.84
+Palpitations:           0.78
+Sweating:               0.72
+AbdominalDistress:      0.67
+Diarrhea:               0.61

@@ -1,0 +1,7 @@
+Hypersomnia:        0.95
+AppetiteChanges:    0.89
+WeightChanges:      0.84
+Fatigue:            0.78
+Insomnia:           0.72
+Pessimism:          0.67
+PoorConcentration:  0.61
