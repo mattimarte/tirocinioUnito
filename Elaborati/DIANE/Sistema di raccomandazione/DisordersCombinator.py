@@ -34,7 +34,7 @@ class ReaderFileProperty :
 
 # Funzione scrittura file di input per COCOS
 def writeFile_COCOS(head, modifier, head_prop, modifier_prop):
-    f = open("prototipi/"+ head + "&" + modifier, "w")
+    f = open("prototipi/"+ head + "_" + modifier, "w")
     f.write("#Title composizione\n")
     f.write("Title : " + head + "-" + modifier + "\n\n")
     f.write("#Concetto Principale\n")
